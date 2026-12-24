@@ -1,0 +1,2502 @@
+[
+ {
+  "n": 1,
+  "id": "b93a7da508d611ebbd99ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Bubacarr Sanneh",
+  "en": "Who was born later, Wolfgang Vondey or Bubacarr Sanneh?",
+  "tn_ar": "شكون يلي تولد بعد   Wolfgang Vondey و الا   Bubacarr Sanneh ؟",
+  "tunizi": "chkoun mawloud ba3ed Wolfgang Vondey wela Bubacarr Sanneh   ?",
+  "cs": "chkoun né après, Wolfgang Vondey wala Bubacarr Sanneh ?"
+ },
+ {
+  "n": 2,
+  "id": "7534fd16096e11ebbdb0ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "no",
+  "en": "Are Coal City, Illinois and Lash Kenar, Nur both located in the same country?",
+  "tn_ar": "Coal City, Illinois و Lash Kenar, Nur الزوز في نفس البلاد؟",
+  "tunizi": "Coal City, Illinois w Lash Kenar, Nur ezzouz fi nafs lebled ?",
+  "cs": "est-ce que Coal City, Illinois w Lash Kenar, Nur fi nafs le pays ?"
+ },
+ {
+  "n": 3,
+  "id": "2207dd2108ea11ebbda7ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Winétt De Rokha",
+  "en": "Who died first, Winétt De Rokha or Paweł Wypych?",
+  "tn_ar": "شكون مات قبل: Winétt de Rokha ولا Paweł Wypych؟",
+  "tunizi": "chkoun met 9bal Winétt de Rokha wala Paweł Wypych ?",
+  "cs": "chkoun met 9bal, Winétt de Rokha wala Paweł Wypych ?"
+ },
+ {
+  "n": 4,
+  "id": "b16690f208a111ebbd79ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Do Dick Cramer and Kaitlin Sandeno have the same nationality?",
+  "tn_ar": "Dick Cramer و Kaitlin Sandeno عندهم نفس الجنسية؟",
+  "tunizi": "Dick Cramer w Kaitlin Sandeno 3andhom nafs el jinsiya ?",
+  "cs": "Dick Cramer w Kaitlin Sandeno 3andhom la même nationalité ?"
+ },
+ {
+  "n": 5,
+  "id": "547835de087f11ebbd6bac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Park So-Jin",
+  "en": "Who was born later, Park So-Jin or Joseph M. Pettit?",
+  "tn_ar": "شكون تولد بعد، Park So-Jin ولا Joseph M. Pettit؟",
+  "tunizi": "chkoun touled ba3d, Park So-Jin wala Joseph M. Pettit ?",
+  "cs": "chkoun né après, Park So-Jin wala Joseph M. Pettit ?"
+ },
+ {
+  "n": 6,
+  "id": "1682466f08e011ebbda1ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Are Sueko Matsueda Kimura and George Watterston both from the same country?",
+  "tn_ar": "Sueko Matsueda Kimura و George Watterston الزوز من نفس البلاد؟",
+  "tunizi": "Sueko Matsueda Kimura w George Watterston ezouz men nafs lebled ?",
+  "cs": "Sueko Matsueda Kimura w George Watterston ezouz mel même pays ?"
+ },
+ {
+  "n": 7,
+  "id": "36810e1f088311ebbd6dac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Natürlich Die Nelli",
+  "en": "Which film was released earlier, Beatrice Wood: Mama Of Dada or Natürlich Die Nelli?",
+  "tn_ar": "اناهو الفيلم يلي خرج قبل، Beatrice Wood: Mama Of Dada ولا Natürlich Die Nelli؟",
+  "tunizi": "anahou film 5raj 9bal, Beatrice Wood: Mama Of Dada wala Natürlich Die Nelli ?",
+  "cs": "anahou film sorti le premier, Beatrice Wood: Mama Of Dada wala Natürlich Die Nelli ?"
+ },
+ {
+  "n": 8,
+  "id": "94e16743087211ebbd66ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "A Night Of Horror",
+  "en": "Which film has more directors, A Night Of Horror or The Whispering Shadow?",
+  "tn_ar": "انهو فيلم عندو مخرجين أكثر، A Night Of Horror ولا The Whispering Shadow؟",
+  "tunizi": "anahou film 3andou mo5rjin akther, A Night Of Horror wala The Whispering Shadow ?",
+  "cs": "anahou film 3andou plus de réalisateurs, A Night Of Horror wala The Whispering Shadow ?"
+ },
+ {
+  "n": 9,
+  "id": "1453406e08bd11ebbd89ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Are Shanghai Normal University and Chaohu University located in the same country?",
+  "tn_ar": "Shanghai Normal University و Chaohu University موجودين في نفس البلاد؟",
+  "tunizi": "Shanghai Normal University w Chaohu University mawjoudin fi nafs lebled ?",
+  "cs": "Shanghai Normal University w Chaohu University fi nafs le pays ?"
+ },
+ {
+  "n": 10,
+  "id": "d5cee073085911ebbd5bac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Leonas Milčius",
+  "en": "Who is younger, Jan Britstra or Leonas Milčius?",
+  "tn_ar": "شكون الأصغر، Jan Britstra ولا Leonas Milčius؟",
+  "tunizi": "chkoun as8ar, Jan Britstra wala Leonas Milčius ?",
+  "cs": "chkoun le plus jeune, Jan Britstra wala Leonas Milčius ?"
+ },
+ {
+  "n": 11,
+  "id": "68a9c7ec085a11ebbd5cac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Are both San Clemente, Brescia and Santi Apostoli, Naples located in the same country?",
+  "tn_ar": "San Clemente, Brescia و Santi Apostoli, Naples الزوز في نفس البلاد؟",
+  "tunizi": "San Clemente, Brescia w Santi Apostoli, Naples ezouz fi nafs lebled ?",
+  "cs": "San Clemente, Brescia w Santi Apostoli, Naples ezouz fi nafs le pays ?"
+ },
+ {
+  "n": 12,
+  "id": "dced4bf7089e11ebbd78ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Are Ntnu University Museum and Anno Museum located in the same country?",
+  "tn_ar": "Ntnu University Museum و Anno Museum موجودين في نفس البلاد؟",
+  "tunizi": "Ntnu University Museum w Anno Museum mawjoudin fi nafs lebled ?",
+  "cs": "Ntnu University Museum w Anno Museum fi nafs le pays ?"
+ },
+ {
+  "n": 13,
+  "id": "8deac61208eb11ebbda7ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Are Jim Kennedy (Manager) and Sharon Erickson Ropes both from the same country?",
+  "tn_ar": "Jim Kennedy (Manager) و Sharon Erickson Ropes الزوز من نفس البلاد؟",
+  "tunizi": "Jim Kennedy (Manager) w Sharon Erickson Ropes ezzouz min nafs lebled ?",
+  "cs": "Jim Kennedy (Manager) w Sharon Erickson Ropes ezzouz mel même pays ?"
+ },
+ {
+  "n": 14,
+  "id": "a4937e2608ec11ebbda7ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "He Snoops To Conquer",
+  "en": "Which film came out earlier, Hot Summer In The City or He Snoops To Conquer?",
+  "tn_ar": "اناهو الفيلم يلي خرج قبل ، Hot Summer In The City ولا He Snoops To Conquer؟",
+  "tunizi": "anahou film yeli 5raj 9bal, Hot Summer In The City wala He Snoops To Conquer ?",
+  "cs": "anahou film sorti le premier, Hot Summer In The City wala He Snoops To Conquer ?"
+ },
+ {
+  "n": 15,
+  "id": "50a052e1085511ebbd59ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Vincent Cobos",
+  "en": "Who is younger, Paul Mokeski or Vincent Cobos?",
+  "tn_ar": "شكون الأصغر، Paul Mokeski ولا Vincent Cobos؟",
+  "tunizi": "chkoun as8ar, Paul Mokeski wala Vincent Cobos ?",
+  "cs": "chkoun le plus jeune, Paul Mokeski wala Vincent Cobos ?"
+ },
+ {
+  "n": 16,
+  "id": "28db126d08c911ebbd92ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Michaela Ek",
+  "en": "Who is younger, George Cawthray or Michaela Ek?",
+  "tn_ar": "شكون الأصغر، George Cawthray ولا Michaela Ek؟",
+  "tunizi": "chkoun as8ar, George Cawthray wala Michaela Ek ?",
+  "cs": "chkoun le plus jeune, George Cawthray wala Michaela Ek ?"
+ },
+ {
+  "n": 17,
+  "id": "8efdf71808af11ebbd83ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "István Ujhelyi",
+  "en": "Who was born first, Botir Qoraev or István Ujhelyi?",
+  "tn_ar": "شكون تولد قبل، Botir Qoraev ولا István Ujhelyi؟",
+  "tunizi": "chkoun twalled 9bal, Botir Qoraev wala István Ujhelyi ?",
+  "cs": "chkoun né le premier, Botir Qoraev wala István Ujhelyi ?"
+ },
+ {
+  "n": 18,
+  "id": "f42b0b5b084e11ebbd56ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Cane Toads: An Unnatural History",
+  "en": "Which film came out first, Maangamizi: The Ancient One or Cane Toads: An Unnatural History?",
+  "tn_ar": "اناهو الفيلم يلي خرج قبل ، Maangamizi: The Ancient One ولا Cane Toads: An Unnatural History؟",
+  "tunizi": "anahou film yeli 5raj 9bal, Maangamizi: The Ancient One wala Cane Toads: An Unnatural History ?",
+  "cs": "anahou film sorti le premier, Maangamizi: The Ancient One wala Cane Toads: An Unnatural History ?"
+ },
+ {
+  "n": 19,
+  "id": "91919890092411ebbdaeac1f6bf848b6",
+  "type": "comparison",
+  "answer": "True As A Turtle",
+  "en": "Which film was released more recently, Carnival Night or True As A Turtle?",
+  "tn_ar": "اناهو الفيلم الأحدث، Carnival Night ولا True As A Turtle؟",
+  "tunizi": "anahou film yeli 5raj a5ir, Carnival Night wala True As A Turtle ?",
+  "cs": "anahou film le plus récent, Carnival Night wala True As A Turtle ?"
+ },
+ {
+  "n": 20,
+  "id": "e8d6343e087b11ebbd69ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Were Jack Robertson (Footballer, Born 1902) and Peter Levy (Cinematographer) of the same nationality?",
+  "tn_ar": "Jack Robertson (Footballer, Born 1902) و Peter Levy (Cinematographer) كانو عندهم نفس الجنسية؟",
+  "tunizi": "Jack Robertson (Footballer, Born 1902) w Peter Levy (Cinematographer) kanou 3andhom nafs el jinsiya ?",
+  "cs": "Jack Robertson (Footballer, Born 1902) w Peter Levy (Cinematographer) kanou 3andhom la même nationalité ?"
+ },
+ {
+  "n": 21,
+  "id": "f343220e08d211ebbd96ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Are Car Trouble (Film) and White Heat (1926 Film) both from the same country?",
+  "tn_ar": "Car Trouble (Film) و White Heat (1926 Film) الزوز من نفس البلاد؟",
+  "tunizi": "Car Trouble (Film) w White Heat (1926 Film) ezzouz min nafs lebled ?",
+  "cs": "Car Trouble (Film) w White Heat (1926 Film) ezzouz mel même pays ?"
+ },
+ {
+  "n": 22,
+  "id": "882b017d089811ebbd77ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Marco Donadel",
+  "en": "Who was born first out of Marco Donadel and Carrie Finlay?",
+  "tn_ar": "شكون تولد قبل، Marco Donadel ولا Carrie Finlay؟",
+  "tunizi": "chkoun twalled 9bal, Marco Donadel wala Carrie Finlay ?",
+  "cs": "chkoun né le premier, Marco Donadel wala Carrie Finlay ?"
+ },
+ {
+  "n": 23,
+  "id": "dc4c7573087211ebbd66ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "no",
+  "en": "Are the bands The Aislers Set and The Hall Effect (Band), from the same country?",
+  "tn_ar": "الفرق The Aislers Set و The Hall Effect (Band) من نفس البلاد؟",
+  "tunizi": "el fira9 The Aislers Set w The Hall Effect (Band) min nafs lebled ?",
+  "cs": "les groupes The Aislers Set w The Hall Effect (Band) mel même pays ?"
+ },
+ {
+  "n": 24,
+  "id": "2ec1a564085911ebbd5bac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Amie Casey",
+  "en": "Who was born later, Jay T. Harris or Amie Casey?",
+  "tn_ar": "شكون تولد بعد، Jay T. Harris ولا Amie Casey؟",
+  "tunizi": "chkoun twalled ba3d, Jay T. Harris wala Amie Casey ?",
+  "cs": "chkoun né après, Jay T. Harris wala Amie Casey ?"
+ },
+ {
+  "n": 25,
+  "id": "b593d864097911ebbdb0ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Are Impotenti Esistenziali and Christ Stopped At Eboli (Film) from the same country?",
+  "tn_ar": "Impotenti Esistenziali و Christ Stopped At Eboli (Film) من نفس البلاد؟",
+  "tunizi": "Impotenti Esistenziali w Christ Stopped At Eboli (Film) min nafs lebled ?",
+  "cs": "Impotenti Esistenziali w Christ Stopped At Eboli (Film) mel même pays ?"
+ },
+ {
+  "n": 26,
+  "id": "dd1a82740baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Eleanor Roosevelt",
+  "en": "Who is James Roosevelt Roosevelt's sibling-in-law?",
+  "tn_ar": "شكون نسيب ولا نسيبة James Roosevelt Roosevelt؟",
+  "tunizi": "chkoun nsib wala nsibet James Roosevelt Roosevelt ?",
+  "cs": "chkoun le beau-frère wala la belle-sœur mta3 James Roosevelt Roosevelt ?"
+ },
+ {
+  "n": 27,
+  "id": "65678df20bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Outey",
+  "en": "Who is Chey Chettha Iii's paternal grandfather?",
+  "tn_ar": "شكون جدّ Chey Chettha Iii من جيهة بوه؟",
+  "tunizi": "chkoun jedd Chey Chettha Iii min jihet bouh ?",
+  "cs": "chkoun le grand-père paternel mta3 Chey Chettha Iii ?"
+ },
+ {
+  "n": 28,
+  "id": "896080880bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "William Talbot, 1st Earl Talbot",
+  "en": "Who is George Rice, 3Rd Baron Dynevor's maternal grandfather?",
+  "tn_ar": "شكون جدّ George Rice, 3Rd Baron Dynevor من جيهة أمو؟",
+  "tunizi": "chkoun jedd George Rice, 3Rd Baron Dynevor min jihet ommou ?",
+  "cs": "chkoun le grand-père maternel mta3 George Rice, 3Rd Baron Dynevor ?"
+ },
+ {
+  "n": 29,
+  "id": "0d9251260baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Nigel Tangye",
+  "en": "Who is the sibling-in-law of Jean Tangye?",
+  "tn_ar": "شكون نسيب ولا نسيبة Jean Tangye؟",
+  "tunizi": "chkoun nsib wala nsibet Jean Tangye ?",
+  "cs": "chkoun le beau-frère wala la belle-sœur mta3 Jean Tangye ?"
+ },
+ {
+  "n": 30,
+  "id": "c2fe721a0baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Margaret Tudor",
+  "en": "Who is James Stewart, 1St Earl Of Moray (1501 Creation)'s stepmother?",
+  "tn_ar": "شكون مرت بو James Stewart, 1St Earl Of Moray (1501 Creation)؟",
+  "tunizi": "chkoun mart bou James Stewart, 1St Earl Of Moray (1501 Creation) ?",
+  "cs": "chkoun la belle-mère mta3 James Stewart, 1St Earl Of Moray (1501 Creation) ?"
+ },
+ {
+  "n": 31,
+  "id": "9ffc814e0baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Guy III, Count of Saint-Pol",
+  "en": "Who is the paternal grandfather of John, Count Of Saint-Pol?",
+  "tn_ar": "شكون جدّ John, Count Of Saint-Pol من جيهة بوه؟",
+  "tunizi": "chkoun jedd John, Count Of Saint-Pol min jihet bouh ?",
+  "cs": "chkoun le grand-père paternel mta3 John, Count Of Saint-Pol ?"
+ },
+ {
+  "n": 32,
+  "id": "57eb52620bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Julius Beerbohm",
+  "en": "Who is the paternal grandfather of Felicity Tree?",
+  "tn_ar": "شكون جدّ Felicity Tree من جيهة بوها؟",
+  "tunizi": "chkoun jedd Felicity Tree min jihet bouha ?",
+  "cs": "chkoun le grand-père paternel mta3 Felicity Tree ?"
+ },
+ {
+  "n": 33,
+  "id": "4a9bfe280baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Luisa de Guzmán",
+  "en": "Who is Luísa, Duchess Of Cadaval's paternal grandmother?",
+  "tn_ar": "شكون جدّة Luísa, Duchess Of Cadaval من جيهة بوها؟",
+  "tunizi": "chkoun jeddet Luísa, Duchess Of Cadaval min jihet bouha ?",
+  "cs": "chkoun la grand-mère paternelle mta3 Luísa, Duchess Of Cadaval ?"
+ },
+ {
+  "n": 34,
+  "id": "4b6b7f4e0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Ellen MacCarthy",
+  "en": "Who is the paternal grandmother of David Barry, 1St Earl Of Barrymore?",
+  "tn_ar": "شكون جدّة David Barry, 1St Earl Of Barrymore من جيهة بوه؟",
+  "tunizi": "chkoun jeddet David Barry, 1St Earl Of Barrymore min jihet bouh ?",
+  "cs": "chkoun la grand-mère paternelle mta3 David Barry, 1St Earl Of Barrymore ?"
+ },
+ {
+  "n": 35,
+  "id": "f35980360bae11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Ernest I, Prince of Anhalt-Dessau",
+  "en": "Who is the paternal grandfather of Bernhard Vii, Prince Of Anhalt-Zerbst?",
+  "tn_ar": "شكون جدّ Bernhard Vii, Prince Of Anhalt-Zerbst من جيهة بوه؟",
+  "tunizi": "chkoun jedd Bernhard Vii, Prince Of Anhalt-Zerbst min jihet bouh ?",
+  "cs": "chkoun le grand-père paternel mta3 Bernhard Vii, Prince Of Anhalt-Zerbst ?"
+ },
+ {
+  "n": 36,
+  "id": "2536562e0baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Charlotte Amalie of Hesse-Kassel",
+  "en": "Who is the mother-in-law of Louise Of Mecklenburg-Güstrow?",
+  "tn_ar": "شكون حماة Louise Of Mecklenburg-Güstrow؟",
+  "tunizi": "chkoun 7mat Louise Of Mecklenburg-Güstrow ?",
+  "cs": "chkoun la belle-mère mta3 Louise Of Mecklenburg-Güstrow ?"
+ },
+ {
+  "n": 37,
+  "id": "c1b112a00baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Sigrid the Haughty",
+  "en": "Who is Anund Jacob's paternal grandmother?",
+  "tn_ar": "شكون جدّة Anund Jacob من جيهة بوه؟",
+  "tunizi": "chkoun jeddet Anund Jacob min jihet bouh ?",
+  "cs": "chkoun la grand-mère paternelle mta3 Anund Jacob ?"
+ },
+ {
+  "n": 38,
+  "id": "e171585c0baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Elvira of Sicily",
+  "en": "Who is the mother-in-law of Mary Of Lusignan, Countess Of Brienne?",
+  "tn_ar": "شكون حماة Mary Of Lusignan, Countess Of Brienne؟",
+  "tunizi": "chkoun 7mat Mary Of Lusignan, Countess Of Brienne ?",
+  "cs": "chkoun la belle-mère mta3 Mary Of Lusignan, Countess Of Brienne ?"
+ },
+ {
+  "n": 39,
+  "id": "347174ec0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Francis Russell",
+  "en": "Who is the paternal grandfather of Hastings Russell, 12Th Duke Of Bedford?",
+  "tn_ar": "شكون جدّ Hastings Russell, 12Th Duke Of Bedford من جيهة بوه؟",
+  "tunizi": "chkoun jedd Hastings Russell, 12Th Duke Of Bedford min jihet bouh ?",
+  "cs": "chkoun le grand-père paternel mta3 Hastings Russell, 12Th Duke Of Bedford ?"
+ },
+ {
+  "n": 40,
+  "id": "b01b7cc40baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Harold Godwinson",
+  "en": "Who is Viacheslav I Of Kiev's maternal grandfather?",
+  "tn_ar": "شكون جدّ Viacheslav I Of Kiev من جيهة أمو؟",
+  "tunizi": "chkoun jedd Viacheslav I Of Kiev min jihet ommou ?",
+  "cs": "chkoun le grand-père maternel mta3 Viacheslav I Of Kiev ?"
+ },
+ {
+  "n": 41,
+  "id": "7c91e6220baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Marie d'Évreux",
+  "en": "Who is the mother-in-law of William Ii, Count Of Hainaut?",
+  "tn_ar": "شكون حماة William Ii, Count Of Hainaut؟",
+  "tunizi": "chkoun 7mat William Ii, Count Of Hainaut ?",
+  "cs": "chkoun la belle-mère mta3 William Ii, Count Of Hainaut ?"
+ },
+ {
+  "n": 42,
+  "id": "248c35e00baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Shah Jahan",
+  "en": "Who is the paternal grandfather of Zubdat-Un-Nissa?",
+  "tn_ar": "شكون جدّ Zubdat-Un-Nissa من جيهة بوها؟",
+  "tunizi": "chkoun jedd Zubdat-Un-Nissa min jihet bouha ?",
+  "cs": "chkoun le grand-père paternel mta3 Zubdat-Un-Nissa ?"
+ },
+ {
+  "n": 43,
+  "id": "87a90ac60bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Halga",
+  "en": "Who is the maternal grandfather of Eysteinn?",
+  "tn_ar": "شكون جدّ Eysteinn من جيهة أمو؟",
+  "tunizi": "chkoun jedd Eysteinn min jihet ommou ?",
+  "cs": "chkoun le grand-père maternel mta3 Eysteinn ?"
+ },
+ {
+  "n": 44,
+  "id": "32eca0e20bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Louise d'Aumont",
+  "en": "Who is Princess Florestine Of Monaco's paternal grandmother?",
+  "tn_ar": "شكون جدّة Princess Florestine Of Monaco من جيهة بوها؟",
+  "tunizi": "chkoun jeddet Princess Florestine Of Monaco min jihet bouha ?",
+  "cs": "chkoun la grand-mère paternelle mta3 Princess Florestine Of Monaco ?"
+ },
+ {
+  "n": 45,
+  "id": "60814b660bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Maud de Clare",
+  "en": "Who is Roger Clifford, 5Th Baron Clifford's paternal grandmother?",
+  "tn_ar": "شكون جدّة Roger Clifford, 5Th Baron Clifford من جيهة بوه؟",
+  "tunizi": "chkoun jeddet Roger Clifford, 5Th Baron Clifford min jihet bouh ?",
+  "cs": "chkoun la grand-mère paternelle mta3 Roger Clifford, 5Th Baron Clifford ?"
+ },
+ {
+  "n": 46,
+  "id": "f96bdeb40baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Jacob de la Gardie",
+  "en": "Who is Magnus Julius De La Gardie's paternal grandfather?",
+  "tn_ar": "شكون جدّ Magnus Julius De La Gardie من جيهة بوه؟",
+  "tunizi": "chkoun jedd Magnus Julius De La Gardie min jihet bouh ?",
+  "cs": "chkoun le grand-père paternel mta3 Magnus Julius De La Gardie ?"
+ },
+ {
+  "n": 47,
+  "id": "82e429da0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Henry I, Count of Holstein-Rendsburg",
+  "en": "Who is Nicholas, Count Of Holstein-Rendsburg's paternal grandfather?",
+  "tn_ar": "شكون جدّ Nicholas, Count Of Holstein-Rendsburg من جيهة بوه؟",
+  "tunizi": "chkoun jedd Nicholas, Count Of Holstein-Rendsburg min jihet bouh ?",
+  "cs": "chkoun le grand-père paternel mta3 Nicholas, Count Of Holstein-Rendsburg ?"
+ },
+ {
+  "n": 48,
+  "id": "6577dfbe0baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Matilda of Boulogne",
+  "en": "Who is Eustace Iv, Count Of Boulogne's mother?",
+  "tn_ar": "شكون أمّ Eustace Iv, Count Of Boulogne؟",
+  "tunizi": "chkoun omm Eustace Iv, Count Of Boulogne ?",
+  "cs": "chkoun la mère mta3 Eustace Iv, Count Of Boulogne ?"
+ },
+ {
+  "n": 49,
+  "id": "2c0d754e0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Conrad II",
+  "en": "Who is the paternal grandfather of Beatrice I, Abbess Of Quedlinburg?",
+  "tn_ar": "شكون جدّ Beatrice I, Abbess Of Quedlinburg من جيهة بوها؟",
+  "tunizi": "chkoun jedd Beatrice I, Abbess Of Quedlinburg min jihet bouha ?",
+  "cs": "chkoun le grand-père paternel mta3 Beatrice I, Abbess Of Quedlinburg ?"
+ },
+ {
+  "n": 50,
+  "id": "664087480baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Thomas Jones",
+  "en": "Who is the paternal grandfather of Arthur Jones, 2Nd Viscount Ranelagh?",
+  "tn_ar": "شكون جدّ Arthur Jones, 2Nd Viscount Ranelagh من جيهة بوه؟",
+  "tunizi": "chkoun jedd Arthur Jones, 2Nd Viscount Ranelagh min jihet bouh ?",
+  "cs": "chkoun le grand-père paternel mta3 Arthur Jones, 2Nd Viscount Ranelagh ?"
+ },
+ {
+  "n": 51,
+  "id": "9cd4f8260bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Tehran",
+  "en": "Where was the place of death of Allah Verdi Mirza Farman Farmaian's father?",
+  "tn_ar": "وين مات بو Allah Verdi Mirza Farman Farmaian؟",
+  "tunizi": "win mét bou Allah Verdi Mirza Farman Farmaian ?",
+  "cs": "win est mort le père mta3 Allah Verdi Mirza Farman Farmaian ?"
+ },
+ {
+  "n": 52,
+  "id": "90639c300bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Brooklyn",
+  "en": "Where was the father of Alexander D. Henderson Jr. born?",
+  "tn_ar": "وين تولد بو Alexander D. Henderson Jr.؟",
+  "tunizi": "win toulled bou Alexander D. Henderson Jr. ?",
+  "cs": "win est né le père mta3 Alexander D. Henderson Jr. ?"
+ },
+ {
+  "n": 53,
+  "id": "aa772e500bda11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Orenburg",
+  "en": "Where was the father of Evgraf Fedorov Jr. born?",
+  "tn_ar": "وين تولد بو Evgraf Fedorov Jr.؟",
+  "tunizi": "win toulled bou Evgraf Fedorov Jr. ?",
+  "cs": "win est né le père mta3 Evgraf Fedorov Jr. ?"
+ },
+ {
+  "n": 54,
+  "id": "23b46a400bda11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Porto",
+  "en": "Where was the director of film Magic Mirror (Film) born?",
+  "tn_ar": "وين تولد المخرج متاع الفيلم Magic Mirror (Film)؟",
+  "tunizi": "win toulled el mo5rej mta3 el film Magic Mirror (Film) ?",
+  "cs": "win est né le réalisateur mta3 el film Magic Mirror (Film) ?"
+ },
+ {
+  "n": 55,
+  "id": "c4b0d44e0bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "2 November 1989",
+  "en": "What is the date of death of Charles Gordon-Lennox, 10Th Duke Of Richmond's father?",
+  "tn_ar": "وقتاش مات بو Charles Gordon-Lennox, 10Th Duke Of Richmond؟",
+  "tunizi": "wa9tech mét bou Charles Gordon-Lennox, 10Th Duke Of Richmond ?",
+  "cs": "c'est quoi la date de décès mta3 bou Charles Gordon-Lennox, 10Th Duke Of Richmond ?"
+ },
+ {
+  "n": 56,
+  "id": "c479659e0bd911eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "October 20, 2003",
+  "en": "When did the director of film The Roller Blade Seven die?",
+  "tn_ar": "وقتاش مات المخرج متاع الفيلم The Roller Blade Seven؟",
+  "tunizi": "wa9tech mét el mo5rej mta3 el film The Roller Blade Seven ?",
+  "cs": "wa9tech mét le réalisateur mta3 el film The Roller Blade Seven ?"
+ },
+ {
+  "n": 57,
+  "id": "686c70060bda11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Hunsur",
+  "en": "What is the place of birth of the director of film Asadhya Aliya?",
+  "tn_ar": "وين تولد المخرج متاع الفيلم Asadhya Aliya؟",
+  "tunizi": "win toulled el mo5rej mta3 el film Asadhya Aliya ?",
+  "cs": "c'est quoi le lieu de naissance mta3 le réalisateur mta3 Asadhya Aliya ?"
+ },
+ {
+  "n": 58,
+  "id": "b87790aa0bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Vienna",
+  "en": "What is the place of birth of Prince Alfred Of Liechtenstein's father?",
+  "tn_ar": "وين تولد بو Prince Alfred Of Liechtenstein؟",
+  "tunizi": "win toulled bou Prince Alfred Of Liechtenstein ?",
+  "cs": "win est né le père mta3 Prince Alfred Of Liechtenstein ?"
+ },
+ {
+  "n": 59,
+  "id": "01b2d6ae0bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "1027",
+  "en": "What is the date of birth of Frederick Of Liege's father?",
+  "tn_ar": "وقتاش تولد بو Frederick Of Liege؟",
+  "tunizi": "wa9tech toulled bou Frederick Of Liege ?",
+  "cs": "c'est quoi la date de naissance mta3 bou Frederick Of Liege ?"
+ },
+ {
+  "n": 60,
+  "id": "35f99ea60bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Florida",
+  "en": "Where was the place of death of the director of film The First Day Of Freedom?",
+  "tn_ar": "وين مات المخرج متاع الفيلم The First Day Of Freedom؟",
+  "tunizi": "win mét el mo5rej mta3 el film The First Day Of Freedom ?",
+  "cs": "win est mort le réalisateur mta3 el film The First Day Of Freedom ?"
+ },
+ {
+  "n": 61,
+  "id": "ae741c140bdc11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Lezhë",
+  "en": "Where was the place of burial of Gjon Kastrioti Ii's father?",
+  "tn_ar": "وين تدفن بو Gjon Kastrioti Ii؟",
+  "tunizi": "win tedfen bou Gjon Kastrioti Ii ?",
+  "cs": "win enterré le père mta3 Gjon Kastrioti Ii ?"
+ },
+ {
+  "n": 62,
+  "id": "30782c0c0bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Toronto",
+  "en": "Where was the place of death of Eric Mcluhan's father?",
+  "tn_ar": "وين مات بو Eric Mcluhan؟",
+  "tunizi": "win mét bou Eric Mcluhan ?",
+  "cs": "win est mort le père mta3 Eric Mcluhan ?"
+ },
+ {
+  "n": 63,
+  "id": "183f6cc40bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "British",
+  "en": "What nationality is Claire Annabel Caroline Grant Duff's father?",
+  "tn_ar": "شنوة جنسية بو Claire Annabel Caroline Grant Duff؟",
+  "tunizi": "chnowa jinsiyet bou Claire Annabel Caroline Grant Duff ?",
+  "cs": "chnowa la nationalité mta3 bou Claire Annabel Caroline Grant Duff ?"
+ },
+ {
+  "n": 64,
+  "id": "fe2d14e40bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "1752",
+  "en": "What is the date of death of Prince Bagrat Of Imereti's father?",
+  "tn_ar": "وقتاش مات بو Prince Bagrat Of Imereti؟",
+  "tunizi": "wa9tech mét bou Prince Bagrat Of Imereti ?",
+  "cs": "c'est quoi la date de décès mta3 bou Prince Bagrat Of Imereti ?"
+ },
+ {
+  "n": 65,
+  "id": "2e50a8760bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "St. Louis, Missouri",
+  "en": "Where was the composer of song Come On (Chuck Berry Song) born?",
+  "tn_ar": "وين تولد الملحّن متاع الأغنية Come On (Chuck Berry Song)؟",
+  "tunizi": "win toulled el mola7en mta3 el oghnia Come On (Chuck Berry Song) ?",
+  "cs": "win est né le compositeur mta3 la chanson Come On (Chuck Berry Song) ?"
+ },
+ {
+  "n": 66,
+  "id": "ba3380fe0bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Central Academy of Drama",
+  "en": "Where did the director of film Spicy Love Soup graduate from?",
+  "tn_ar": "المخرج متاع الفيلم Spicy Love Soup منين تخرّج؟",
+  "tunizi": "el mo5rej mta3 el film Spicy Love Soup mnin t5arraj ?",
+  "cs": "le réalisateur mta3 Spicy Love Soup, men anahi école t5arraj ?"
+ },
+ {
+  "n": 67,
+  "id": "5b7b056a0bda11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "30 March 1785",
+  "en": "When was Charles Hardinge, 2Nd Viscount Hardinge's father born?",
+  "tn_ar": "وقتاش تولد بو Charles Hardinge, 2Nd Viscount Hardinge؟",
+  "tunizi": "wa9tech toulled bou Charles Hardinge, 2Nd Viscount Hardinge ?",
+  "cs": "wa9tech est né le père mta3 Charles Hardinge, 2Nd Viscount Hardinge ?"
+ },
+ {
+  "n": 68,
+  "id": "e81fc36c0bd911eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "QV66",
+  "en": "Where was the place of burial of Pareherwenemef's mother?",
+  "tn_ar": "وين تدفنت أمّ Pareherwenemef؟",
+  "tunizi": "win tedfnet omm Pareherwenemef ?",
+  "cs": "win enterrée la mère mta3 Pareherwenemef ?"
+ },
+ {
+  "n": 69,
+  "id": "b729a3c80bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Ardmore, County Waterford",
+  "en": "Where was the director of film The January Man born?",
+  "tn_ar": "وين تولد المخرج متاع الفيلم The January Man؟",
+  "tunizi": "win toulled el mo5rej mta3 el film The January Man ?",
+  "cs": "win est né le réalisateur mta3 el film The January Man ?"
+ },
+ {
+  "n": 70,
+  "id": "76bb71320bdc11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "October 2, 1998",
+  "en": "When did the performer of song Rudolph The Red-Nosed Reindeer (Song) die?",
+  "tn_ar": "وقتاش مات المغنّي متاع الأغنية Rudolph The Red-Nosed Reindeer (Song)؟",
+  "tunizi": "wa9tech mét el mo8anni mta3 el oghnia Rudolph The Red-Nosed Reindeer (Song) ?",
+  "cs": "wa9tech mét le chanteur mta3 la chanson Rudolph The Red-Nosed Reindeer (Song) ?"
+ },
+ {
+  "n": 71,
+  "id": "eb46e4360bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "German",
+  "en": "What nationality is the founder of Udet Flugzeugbau?",
+  "tn_ar": "شنوة جنسية المؤسس متاع Udet Flugzeugbau؟",
+  "tunizi": "chnowa jinsiyet el mo2assis mta3 Udet Flugzeugbau ?",
+  "cs": "chnowa la nationalité mta3 le fondateur mta3 Udet Flugzeugbau ?"
+ },
+ {
+  "n": 72,
+  "id": "5bd4d98a0bdc11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Reykjavík",
+  "en": "What is the place of birth of the performer of song All Neon Like?",
+  "tn_ar": "وين تولد المغنّي متاع الأغنية All Neon Like؟",
+  "tunizi": "win toulled el mo8anni mta3 el oghnia All Neon Like ?",
+  "cs": "win est né l'interprète mta3 la chanson All Neon Like ?"
+ },
+ {
+  "n": 73,
+  "id": "3956e2ea0bdc11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Houston, Texas",
+  "en": "Where did the director of film The House Of Bernarda Alba (1982 Film) die?",
+  "tn_ar": "وين مات المخرج متاع الفيلم The House Of Bernarda Alba (1982 Film)؟",
+  "tunizi": "win mét el mo5rej mta3 el film The House Of Bernarda Alba (1982 Film) ?",
+  "cs": "win est mort le réalisateur mta3 el film The House Of Bernarda Alba (1982 Film) ?"
+ },
+ {
+  "n": 74,
+  "id": "15ad8e220bda11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "United States",
+  "en": "Which country Josie Fitial's husband is from?",
+  "tn_ar": "راجل Josie Fitial من انهي بلاد؟",
+  "tunizi": "rajel Josie Fitial men anahi bled ?",
+  "cs": "le mari mta3 Josie Fitial men anahi pays ?"
+ },
+ {
+  "n": 75,
+  "id": "07723b420bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Vienna",
+  "en": "Where was the director of film Roses From The South (1954 Film) born?",
+  "tn_ar": "وين تولد المخرج متاع الفيلم Roses From The South (1954 Film)؟",
+  "tunizi": "win toulled el mo5rej mta3 el film Roses From The South (1954 Film) ?",
+  "cs": "win est né le réalisateur mta3 el film Roses From The South (1954 Film) ?"
+ },
+ {
+  "n": 76,
+  "id": "a661722808c211ebbd8cac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Three Hearts For Julia",
+  "en": "Which film has the director born first, Three Hearts For Julia or I Piaceri Dello Scapolo?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد قبل، Three Hearts For Julia ولا I Piaceri Dello Scapolo؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled 9bal, Three Hearts For Julia wala I Piaceri Dello Scapolo ?",
+  "cs": "anahou el film le réalisateur mta3ou né le premier, Three Hearts For Julia wala I Piaceri Dello Scapolo ?"
+ },
+ {
+  "n": 77,
+  "id": "a405c165088111ebbd6dac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Circus Ramudu",
+  "en": "Which film has the director who is older than the other, Circus Ramudu or My Left Foot?",
+  "tn_ar": "انهو فيلم المخرج متاعو أكبر، Circus Ramudu ولا My Left Foot؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou akbar, Circus Ramudu wala My Left Foot ?",
+  "cs": "anahou el film le réalisateur mta3ou plus âgé, Circus Ramudu wala My Left Foot ?"
+ },
+ {
+  "n": 78,
+  "id": "3117328a085611ebbd59ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "His Guardian Auto",
+  "en": "Which film has the director who is older than the other, One Brief Summer or His Guardian Auto?",
+  "tn_ar": "انهو فيلم المخرج متاعو أكبر، One Brief Summer ولا His Guardian Auto؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou akbar, One Brief Summer wala His Guardian Auto ?",
+  "cs": "anahou el film le réalisateur mta3ou plus âgé, One Brief Summer wala His Guardian Auto ?"
+ },
+ {
+  "n": 79,
+  "id": "53df937208ae11ebbd83ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "The Abyss",
+  "en": "Which film has the director born later, The Abyss or Going Hollywood?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد بعد، The Abyss ولا Going Hollywood؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled ba3d, The Abyss wala Going Hollywood ?",
+  "cs": "anahou el film le réalisateur mta3ou né après, The Abyss wala Going Hollywood ?"
+ },
+ {
+  "n": 80,
+  "id": "65628236088a11ebbd6fac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Father'S Doing Fine",
+  "en": "Which film has the director born earlier, Undercover Brother or Father'S Doing Fine?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد قبل، Undercover Brother ولا Father'S Doing Fine؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled 9bal, Undercover Brother wala Father'S Doing Fine ?",
+  "cs": "anahou el film le réalisateur mta3ou né avant, Undercover Brother wala Father'S Doing Fine ?"
+ },
+ {
+  "n": 81,
+  "id": "6402ff7a089811ebbd77ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Kuei-Mei, A Woman",
+  "en": "Which film whose director was born first, Kuei-Mei, A Woman or A Castle In Italy?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد قبل، Kuei-Mei, A Woman ولا A Castle In Italy؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled 9bal, Kuei-Mei, A Woman wala A Castle In Italy ?",
+  "cs": "anahou el film le réalisateur mta3ou né le premier, Kuei-Mei, A Woman wala A Castle In Italy ?"
+ },
+ {
+  "n": 82,
+  "id": "5dbb0e10086f11ebbd62ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Elisa & Marcela",
+  "en": "Which film whose director is younger, Elisa & Marcela or The Heart Of Youth?",
+  "tn_ar": "انهو فيلم المخرج متاعو أصغر، Elisa & Marcela ولا The Heart Of Youth؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou as8ar, Elisa & Marcela wala The Heart Of Youth ?",
+  "cs": "anahou el film le réalisateur mta3ou plus jeune, Elisa & Marcela wala The Heart Of Youth ?"
+ },
+ {
+  "n": 83,
+  "id": "28946ecc089011ebbd72ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Toll Of The Desert",
+  "en": "Which film has the director who was born later, Toll Of The Desert or One Wild Ride?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد بعد، Toll Of The Desert ولا One Wild Ride؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled ba3d, Toll Of The Desert wala One Wild Ride ?",
+  "cs": "anahou el film le réalisateur mta3ou né après, Toll Of The Desert wala One Wild Ride ?"
+ },
+ {
+  "n": 84,
+  "id": "42e4ba68089d11ebbd78ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "yes",
+  "en": "Do director of film Burke & Hare (1971 Film) and director of film King Lear (1999 Film) have the same nationality?",
+  "tn_ar": "المخرج متاع Burke & Hare (1971 Film) و المخرج متاع King Lear (1999 Film) عندهم نفس الجنسية؟",
+  "tunizi": "el mo5rej mta3 Burke & Hare (1971 Film) w el mo5rej mta3 King Lear (1999 Film) 3andhom nafs el jinsiya ?",
+  "cs": "le réalisateur mta3 Burke & Hare (1971 Film) w le réalisateur mta3 King Lear (1999 Film) 3andhom la même nationalité ?"
+ },
+ {
+  "n": 85,
+  "id": "a246875408d211ebbd96ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Fatma Bacı",
+  "en": "Which film has the director born first, Shah Jahan Regency or Fatma Bacı?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد قبل، Shah Jahan Regency ولا Fatma Bacı؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled 9bal, Shah Jahan Regency wala Fatma Bacı ?",
+  "cs": "anahou el film le réalisateur mta3ou né le premier, Shah Jahan Regency wala Fatma Bacı ?"
+ },
+ {
+  "n": 86,
+  "id": "b84e31ed088111ebbd6dac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Jeepers Creepers 2",
+  "en": "Which film has the director who was born first, Catch That Kid or Jeepers Creepers 2?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد قبل، Catch That Kid ولا Jeepers Creepers 2؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled 9bal, Catch That Kid wala Jeepers Creepers 2 ?",
+  "cs": "anahou el film le réalisateur mta3ou né le premier, Catch That Kid wala Jeepers Creepers 2 ?"
+ },
+ {
+  "n": 87,
+  "id": "ca3e5ea408cc11ebbd93ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Freakin' Beautiful World",
+  "en": "Which film has the director born later, Freakin' Beautiful World or Billy Two Hats?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد بعد، Freakin' Beautiful World ولا Billy Two Hats؟",
+  "tunizi": "anahou film el mo5rej mta3ou toulled ba3d, Freakin' Beautiful World wala Billy Two Hats ?",
+  "cs": "anahou el film le réalisateur mta3ou né après, Freakin' Beautiful World wala Billy Two Hats ?"
+ },
+ {
+  "n": 88,
+  "id": "6676d514085811ebbd5aac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "no",
+  "en": "Do both films Aranmanai 2 and Should Husbands Work? have the directors that share the same nationality?",
+  "tn_ar": "الفيلمين Aranmanai 2 و Should Husbands Work? المخرجين متاعهم عندهم نفس الجنسية؟",
+  "tunizi": "el zoz film Aranmanai 2 w Should Husbands Work? el mo5rjin mta3hom 3andhom nafs el jinsiya ?",
+  "cs": "les deux films Aranmanai 2 w Should Husbands Work?, les réalisateurs mta3hom 3andhom la même nationalité ?"
+ },
+ {
+  "n": 89,
+  "id": "469cfb7a088911ebbd6eac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Scattergood Survives A Murder",
+  "en": "Which film has the director who was born first, Mickey'S Big Broadcast or Scattergood Survives A Murder?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد قبل، Mickey'S Big Broadcast ولا Scattergood Survives A Murder؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled 9bal, Mickey'S Big Broadcast wala Scattergood Survives A Murder ?",
+  "cs": "anahou el film le réalisateur mta3ou né le premier, Mickey'S Big Broadcast wala Scattergood Survives A Murder ?"
+ },
+ {
+  "n": 90,
+  "id": "122324e8089111ebbd72ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Parachute Nurse",
+  "en": "Which film has the director who is older than the other, The Galloping Kid or Parachute Nurse?",
+  "tn_ar": "انهو فيلم المخرج متاعو أكبر، The Galloping Kid ولا Parachute Nurse؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou akbar, The Galloping Kid wala Parachute Nurse ?",
+  "cs": "anahou el film le réalisateur mta3ou plus âgé, The Galloping Kid wala Parachute Nurse ?"
+ },
+ {
+  "n": 91,
+  "id": "8f2c1576089611ebbd76ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "A Glimpse Of Paradise",
+  "en": "Which film has the director born earlier, Charley One-Eye or A Glimpse Of Paradise?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد قبل، Charley One-Eye ولا A Glimpse Of Paradise؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled 9bal, Charley One-Eye wala A Glimpse Of Paradise ?",
+  "cs": "anahou el film le réalisateur mta3ou né avant, Charley One-Eye wala A Glimpse Of Paradise ?"
+ },
+ {
+  "n": 92,
+  "id": "cd336290089911ebbd77ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Un Monde Nouveau",
+  "en": "Which film has the director who was born earlier, Heartbreak Ridge or Un Monde Nouveau?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد قبل، Heartbreak Ridge ولا Un Monde Nouveau؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled 9bal, Heartbreak Ridge wala Un Monde Nouveau ?",
+  "cs": "anahou el film le réalisateur mta3ou né avant, Heartbreak Ridge wala Un Monde Nouveau ?"
+ },
+ {
+  "n": 93,
+  "id": "6478283c085611ebbd59ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "yes",
+  "en": "Do director of film Father'S Day (1996 Film) and director of film The Pursuit Of Happiness (1971 Film) have the same nationality?",
+  "tn_ar": "المخرج متاع Father'S Day (1996 Film) و المخرج متاع The Pursuit Of Happiness (1971 Film) عندهم نفس الجنسية؟",
+  "tunizi": "el mo5rej mta3 Father'S Day (1996 Film) w el mo5rej mta3 The Pursuit Of Happiness (1971 Film) 3andhom nafs el jinsiya ?",
+  "cs": "le réalisateur mta3 Father'S Day (1996 Film) w le réalisateur mta3 The Pursuit Of Happiness (1971 Film) 3andhom la même nationalité ?"
+ },
+ {
+  "n": 94,
+  "id": "9711615e08cf11ebbd95ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "The Lady Takes A Flyer",
+  "en": "Which film has the director who is older than the other, Taming Of The Fire or The Lady Takes A Flyer?",
+  "tn_ar": "انهو فيلم المخرج متاعو أكبر، Taming Of The Fire ولا The Lady Takes A Flyer؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou akbar, Taming Of The Fire wala The Lady Takes A Flyer ?",
+  "cs": "anahou el film le réalisateur mta3ou plus âgé, Taming Of The Fire wala The Lady Takes A Flyer ?"
+ },
+ {
+  "n": 95,
+  "id": "fc1d47b7088e11ebbd70ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Winds Of Chance",
+  "en": "Which film has the director who was born earlier, The Company Men or Winds Of Chance?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد قبل، The Company Men ولا Winds Of Chance؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled 9bal, The Company Men wala Winds Of Chance ?",
+  "cs": "anahou el film le réalisateur mta3ou né avant, The Company Men wala Winds Of Chance ?"
+ },
+ {
+  "n": 96,
+  "id": "75285a6d088811ebbd6eac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Nagalit Ang Buwan Sa Haba Ng Gabi",
+  "en": "Which film has the director died earlier, Hot Rod Rumble or Nagalit Ang Buwan Sa Haba Ng Gabi?",
+  "tn_ar": "انهو فيلم المخرج متاعو مات قبل، Hot Rod Rumble ولا Nagalit Ang Buwan Sa Haba Ng Gabi؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou mét 9bal, Hot Rod Rumble wala Nagalit Ang Buwan Sa Haba Ng Gabi ?",
+  "cs": "anahou el film le réalisateur mta3ou décédé le premier, Hot Rod Rumble wala Nagalit Ang Buwan Sa Haba Ng Gabi ?"
+ },
+ {
+  "n": 97,
+  "id": "9e6d7bdc08a111ebbd79ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Charlie Chan In Honolulu",
+  "en": "Which film has the director born earlier, The House By The Cemetery or Charlie Chan In Honolulu?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد قبل، The House By The Cemetery ولا Charlie Chan In Honolulu؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled 9bal, The House By The Cemetery wala Charlie Chan In Honolulu ?",
+  "cs": "anahou el film le réalisateur mta3ou né avant, The House By The Cemetery wala Charlie Chan In Honolulu ?"
+ },
+ {
+  "n": 98,
+  "id": "1dd18a37086a11ebbd5fac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "The Crowning Touch",
+  "en": "Which film has the director who was born later, All The Gold In The World or The Crowning Touch?",
+  "tn_ar": "انهو فيلم المخرج متاعو تولد بعد، All The Gold In The World ولا The Crowning Touch؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou toulled ba3d, All The Gold In The World wala The Crowning Touch ?",
+  "cs": "anahou el film le réalisateur mta3ou né après, All The Gold In The World wala The Crowning Touch ?"
+ },
+ {
+  "n": 99,
+  "id": "08790c94087511ebbd67ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "yes",
+  "en": "Are director of film Tierra Madre and director of film The Confirmation both from the same country?",
+  "tn_ar": "المخرج متاع Tierra Madre و المخرج متاع The Confirmation الزوز من نفس البلاد؟",
+  "tunizi": "el mo5rej mta3 Tierra Madre w el mo5rej mta3 The Confirmation ezzouz min nafs lebled ?",
+  "cs": "le réalisateur mta3 Tierra Madre w le réalisateur mta3 The Confirmation ezzouz mel même pays ?"
+ },
+ {
+  "n": 100,
+  "id": "c3f4d7a908a911ebbd80ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Mexican Spitfire'S Elephant",
+  "en": "Which film has the director died later, Mexican Spitfire'S Elephant or Revenge (1918 Film)?",
+  "tn_ar": "انهو فيلم المخرج متاعو مات بعد، Mexican Spitfire'S Elephant ولا Revenge (1918 Film)؟",
+  "tunizi": "anahou el film eli mo5rej mta3ou mét ba3d, Mexican Spitfire'S Elephant wala Revenge (1918 Film) ?",
+  "cs": "anahou el film le réalisateur mta3ou décédé après, Mexican Spitfire'S Elephant wala Revenge (1918 Film) ?"
+ },
+ {
+  "n": 101,
+  "id": "9dc413af090311ebbdadac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Prince Of Arcadia",
+  "en": "Which film was released earlier, Prince Of Arcadia or Italia-Germania 4-3?",
+  "tn_ar": "أما فيلم خرج قبل، Prince Of Arcadia ولا Italia-Germania 4-3؟",
+  "tunizi": "ema film khraj 9bal, Prince Of Arcadia wala Italia-Germania 4-3 ?",
+  "cs": "ema film sorti le premier, Prince Of Arcadia wala Italia-Germania 4-3 ?"
+ },
+ {
+  "n": 102,
+  "id": "3441959e090f11ebbdadac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Flirting In The Air",
+  "en": "Which film was released first, A Conspiracy Of Faith or Flirting In The Air?",
+  "tn_ar": "أما فيلم خرج الأول، A Conspiracy Of Faith ولا Flirting In The Air؟",
+  "tunizi": "ema film khraj lowel, A Conspiracy Of Faith wala Flirting In The Air ?",
+  "cs": "ema film sorti en premier, A Conspiracy Of Faith wala Flirting In The Air ?"
+ },
+ {
+  "n": 103,
+  "id": "f8ea31df08e911ebbda7ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "P. J. Abbott",
+  "en": "Who is younger, P. J. Abbott or Kathleen Vereecken?",
+  "tn_ar": "شكون الأصغر، P. J. Abbott ولا Kathleen Vereecken؟",
+  "tunizi": "chkoun asghar, P. J. Abbott wala Kathleen Vereecken ?",
+  "cs": "chkoun le plus jeune, P. J. Abbott wala Kathleen Vereecken ?"
+ },
+ {
+  "n": 104,
+  "id": "2ec211d7086911ebbd5eac1f6bf848b6",
+  "type": "comparison",
+  "answer": "John Duncan Macfarlane",
+  "en": "Who is younger, John Duncan Macfarlane or Andrés Manuel Del Río?",
+  "tn_ar": "شكون الأصغر، John Duncan Macfarlane ولا Andrés Manuel Del Río؟",
+  "tunizi": "chkoun asghar, John Duncan Macfarlane wala Andrés Manuel Del Río ?",
+  "cs": "chkoun le plus jeune, John Duncan Macfarlane wala Andrés Manuel Del Río ?"
+ },
+ {
+  "n": 105,
+  "id": "2ce0057a085111ebbd58ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "The King Of Marvin Gardens",
+  "en": "Which film was released earlier, The Goldcabbage Family Breaks The Bank or The King Of Marvin Gardens?",
+  "tn_ar": "أما فيلم خرج قبل، The Goldcabbage Family Breaks The Bank ولا The King Of Marvin Gardens؟",
+  "tunizi": "ema film khraj 9bal, The Goldcabbage Family Breaks The Bank wala The King Of Marvin Gardens ?",
+  "cs": "ema film sorti avant, The Goldcabbage Family Breaks The Bank wala The King Of Marvin Gardens ?"
+ },
+ {
+  "n": 106,
+  "id": "db0b2ec2086f11ebbd62ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Tonje Kristiansen",
+  "en": "Who was born first out of Tonje Kristiansen and Evin Incir?",
+  "tn_ar": "شكون تولد الأول، Tonje Kristiansen ولا Evin Incir؟",
+  "tunizi": "chkoun touled lowel, Tonje Kristiansen wala Evin Incir ?",
+  "cs": "chkoun né le premier, Tonje Kristiansen wala Evin Incir ?"
+ },
+ {
+  "n": 107,
+  "id": "629a0bd0093011ebbdaeac1f6bf848b6",
+  "type": "comparison",
+  "answer": "The Decline And Fall Of Heavenly",
+  "en": "Which album came out earlier, The Decline And Fall Of Heavenly or Alphagene?",
+  "tn_ar": "أنا ألبوم خرج قبل، The Decline And Fall Of Heavenly ولا Alphagene؟",
+  "tunizi": "ena album khraj 9bal, The Decline And Fall Of Heavenly wala Alphagene ?",
+  "cs": "ena album sorti avant, The Decline And Fall Of Heavenly wala Alphagene ?"
+ },
+ {
+  "n": 108,
+  "id": "60736868093d11ebbdaeac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Thai Mozhi",
+  "en": "Which film came out first, How To Avoid Everything or Thai Mozhi?",
+  "tn_ar": "أما فيلم خرج الأول، How To Avoid Everything ولا Thai Mozhi؟",
+  "tunizi": "ema film khraj lowel, How To Avoid Everything wala Thai Mozhi ?",
+  "cs": "ema film sorti en premier, How To Avoid Everything wala Thai Mozhi ?"
+ },
+ {
+  "n": 109,
+  "id": "02940204087811ebbd67ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Did Isabelle Meyer and André Roch have the same nationality?",
+  "tn_ar": "Isabelle Meyer و André Roch عندهم نفس الجنسية؟",
+  "tunizi": "Isabelle Meyer w André Roch 3andhom nafs el jinsiya ?",
+  "cs": "Isabelle Meyer w André Roch 3andhom la même nationalité ?"
+ },
+ {
+  "n": 110,
+  "id": "58bf032308c811ebbd91ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Are Bécassine (2018 Film) and The Smell Of Us both from the same country?",
+  "tn_ar": "Bécassine (2018 Film) و The Smell Of Us الزوز من نفس البلاد؟",
+  "tunizi": "Bécassine (2018 Film) w The Smell Of Us ezzouz men nafs lebled ?",
+  "cs": "Bécassine (2018 Film) w The Smell Of Us ezzouz men le même pays ?"
+ },
+ {
+  "n": 111,
+  "id": "72905066086f11ebbd62ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Seo Bong-Soo",
+  "en": "Who was born earlier, Seth Andrews or Seo Bong-Soo?",
+  "tn_ar": "شكون تولد قبل، Seth Andrews ولا Seo Bong-Soo؟",
+  "tunizi": "chkoun touled 9bal, Seth Andrews wala Seo Bong-Soo ?",
+  "cs": "chkoun né avant, Seth Andrews wala Seo Bong-Soo ?"
+ },
+ {
+  "n": 112,
+  "id": "e941030608ee11ebbda8ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Did Louis Le Prince (Composer) and Léonce Jore share the same nationality?",
+  "tn_ar": "Louis Le Prince (Composer) و Léonce Jore عندهم نفس الجنسية؟",
+  "tunizi": "Louis Le Prince (Composer) w Léonce Jore 3andhom nafs el jinsiya ?",
+  "cs": "Louis Le Prince (Composer) w Léonce Jore 3andhom la même nationalité ?"
+ },
+ {
+  "n": 113,
+  "id": "55dc04d2093d11ebbdaeac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Ghosts Of Abu Ghraib",
+  "en": "Which film was released more recently, Ghosts Of Abu Ghraib or Gents Without Cents?",
+  "tn_ar": "أما فيلم خرج مؤخر، Ghosts Of Abu Ghraib ولا Gents Without Cents؟",
+  "tunizi": "ema film khraj m2a5er, Ghosts Of Abu Ghraib wala Gents Without Cents ?",
+  "cs": "ema film sorti le plus récemment, Ghosts Of Abu Ghraib wala Gents Without Cents ?"
+ },
+ {
+  "n": 114,
+  "id": "6ea65b060baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Robert I",
+  "en": "Who is Robert, Archduke Of Austria-Este's maternal grandfather?",
+  "tn_ar": "شكون جد Robert, Archduke Of Austria-Este من جيهة أمو؟",
+  "tunizi": "chkoun jed Robert, Archduke Of Austria-Este men jihet ommou ?",
+  "cs": "chkoun le grand-père maternel mta3 Robert, Archduke Of Austria-Este ?"
+ },
+ {
+  "n": 115,
+  "id": "6a8a2f880bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Gozlin, Count of Bidgau",
+  "en": "Who is Godfrey Ii, Duke Of Lower Lorraine's paternal grandfather?",
+  "tn_ar": "شكون جد Godfrey Ii, Duke Of Lower Lorraine من جيهة بوه؟",
+  "tunizi": "chkoun jed Godfrey Ii, Duke Of Lower Lorraine men jihet bouh ?",
+  "cs": "chkoun le grand-père paternel mta3 Godfrey Ii, Duke Of Lower Lorraine ?"
+ },
+ {
+  "n": 116,
+  "id": "db9c6d860baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Miguel I of Portugal",
+  "en": "Who is Infanta Adelgundes, Duchess Of Guimarães's father?",
+  "tn_ar": "شكون بو Infanta Adelgundes, Duchess Of Guimarães؟",
+  "tunizi": "chkoun bou Infanta Adelgundes, Duchess Of Guimarães ?",
+  "cs": "chkoun le père mta3 Infanta Adelgundes, Duchess Of Guimarães ?"
+ },
+ {
+  "n": 117,
+  "id": "135fde100bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Alice Maud Knox",
+  "en": "Who is the paternal grandmother of David Pigot (Cricketer, Born 1929)?",
+  "tn_ar": "شكون جدة David Pigot (Cricketer, Born 1929) من جيهة بوه؟",
+  "tunizi": "chkoun jadda mta3 David Pigot (Cricketer, Born 1929) men jihet bouh ?",
+  "cs": "chkoun la grand-mère paternelle mta3 David Pigot (Cricketer, Born 1929) ?"
+ },
+ {
+  "n": 118,
+  "id": "eea784e20baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Anna of Hesse",
+  "en": "Who is John Casimir, Count Palatine Of Kleeburg's paternal grandmother?",
+  "tn_ar": "شكون جدة John Casimir, Count Palatine Of Kleeburg من جيهة بوه؟",
+  "tunizi": "chkoun jadda mta3 John Casimir, Count Palatine Of Kleeburg men jihet bouh ?",
+  "cs": "chkoun la grand-mère paternelle mta3 John Casimir, Count Palatine Of Kleeburg ?"
+ },
+ {
+  "n": 119,
+  "id": "e895f9c60baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Juliana Molyneux",
+  "en": "Who is Lord Henry Howard-Molyneux-Howard's mother?",
+  "tn_ar": "شكون أم Lord Henry Howard-Molyneux-Howard؟",
+  "tunizi": "chkoun om Lord Henry Howard-Molyneux-Howard ?",
+  "cs": "chkoun la mère mta3 Lord Henry Howard-Molyneux-Howard ?"
+ },
+ {
+  "n": 120,
+  "id": "556087660baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Galeazzo Maria Sforza",
+  "en": "Who is Ottaviano Riario's maternal grandfather?",
+  "tn_ar": "شكون جد Ottaviano Riario من جيهة أمو؟",
+  "tunizi": "chkoun jed Ottaviano Riario men jihet ommou ?",
+  "cs": "chkoun le grand-père maternel mta3 Ottaviano Riario ?"
+ },
+ {
+  "n": 121,
+  "id": "6a74a9880bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Eleanor of Arborea",
+  "en": "Who is Frederick Of Arborea's mother?",
+  "tn_ar": "شكون أم Frederick Of Arborea؟",
+  "tunizi": "chkoun om Frederick Of Arborea ?",
+  "cs": "chkoun la mère mta3 Frederick Of Arborea ?"
+ },
+ {
+  "n": 122,
+  "id": "ef50c4040bae11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Hezzelin I",
+  "en": "Who is Hermann Ii, Count Palatine Of Lotharingia's paternal grandfather?",
+  "tn_ar": "شكون جد Hermann Ii, Count Palatine Of Lotharingia من جيهة بوه؟",
+  "tunizi": "chkoun jed Hermann Ii, Count Palatine Of Lotharingia men jihet bouh ?",
+  "cs": "chkoun le grand-père paternel mta3 Hermann Ii, Count Palatine Of Lotharingia ?"
+ },
+ {
+  "n": 123,
+  "id": "272e7aa00bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Bungeni Zwelidumile Sigcawu",
+  "en": "Who is Zwelonke Sigcawu's paternal grandfather?",
+  "tn_ar": "شكون جد Zwelonke Sigcawu من جيهة بوه؟",
+  "tunizi": "chkoun jed Zwelonke Sigcawu men jihet bouh ?",
+  "cs": "chkoun le grand-père paternel mta3 Zwelonke Sigcawu ?"
+ },
+ {
+  "n": 124,
+  "id": "77ddd5fe0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Frederick V",
+  "en": "Who is the father-in-law of Landgravine Charlotte Of Hesse-Kassel?",
+  "tn_ar": "شكون عم (بو الراجل) Landgravine Charlotte Of Hesse-Kassel؟",
+  "tunizi": "chkoun 3am (bou rajel) Landgravine Charlotte Of Hesse-Kassel ?",
+  "cs": "chkoun le beau-père mta3 Landgravine Charlotte Of Hesse-Kassel ?"
+ },
+ {
+  "n": 125,
+  "id": "eafa4baa0bae11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Władysław I Herman",
+  "en": "Who is Judith Of Poland's paternal grandfather?",
+  "tn_ar": "شكون جد Judith Of Poland من جيهة بوها؟",
+  "tunizi": "chkoun jed Judith Of Poland men jihet bouha ?",
+  "cs": "chkoun le grand-père paternel mta3 Judith Of Poland ?"
+ },
+ {
+  "n": 126,
+  "id": "bd29365e0baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Sir Michael Stanhope",
+  "en": "Who is the paternal grandfather of Sir John Stanhope?",
+  "tn_ar": "شكون جد Sir John Stanhope من جيهة بوه؟",
+  "tunizi": "chkoun jed Sir John Stanhope men jihet bouh ?",
+  "cs": "chkoun le grand-père paternel mta3 Sir John Stanhope ?"
+ },
+ {
+  "n": 127,
+  "id": "ba4e11260bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Israel",
+  "en": "Which country the director of film Crime And Punishment (2002 Russian Film) is from?",
+  "tn_ar": "المخرج متاع الفيلم Crime And Punishment (2002 Russian Film) منين، من أنا بلاد؟",
+  "tunizi": "el mo5rej mta3 el film Crime And Punishment (2002 Russian Film) mnin, men ena bled ?",
+  "cs": "le réalisateur mta3 el film Crime And Punishment (2002 Russian Film) men ena pays ?"
+ },
+ {
+  "n": 128,
+  "id": "f2d520b00bdc11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "19 December 1475",
+  "en": "When did John Of Luxembourg, Count Of Soissons's father die?",
+  "tn_ar": "وقتاش مات بو John Of Luxembourg, Count Of Soissons؟",
+  "tunizi": "wa9tech met bou John Of Luxembourg, Count Of Soissons ?",
+  "cs": "wa9tech est mort le père mta3 John Of Luxembourg, Count Of Soissons ?"
+ },
+ {
+  "n": 129,
+  "id": "70f2e9ae0bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Morocco",
+  "en": "Where was the father of Idris Al-Ma'Mun born?",
+  "tn_ar": "وين تولد بو Idris Al-Ma'Mun؟",
+  "tunizi": "win tweled bou Idris Al-Ma'Mun ?",
+  "cs": "win est né le père mta3 Idris Al-Ma'Mun ?"
+ },
+ {
+  "n": 130,
+  "id": "4fa0efd00bd911eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "New York",
+  "en": "What is the place of birth of the director of film Thy Neighbor'S Wife (2001 Film)?",
+  "tn_ar": "وين تولد المخرج متاع الفيلم Thy Neighbor'S Wife (2001 Film)؟",
+  "tunizi": "win tweled el mo5rej mta3 el film Thy Neighbor'S Wife (2001 Film) ?",
+  "cs": "win est né le réalisateur mta3 el film Thy Neighbor'S Wife (2001 Film) ?"
+ },
+ {
+  "n": 131,
+  "id": "9ee0ca140bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "4 February 1890",
+  "en": "What is the date of death of Princess María Cristina Of Orléans's father?",
+  "tn_ar": "وقتاش مات بو Princess María Cristina Of Orléans؟",
+  "tunizi": "wa9tech met bou Princess María Cristina Of Orléans ?",
+  "cs": "c'est quoi la date de décès mta3 le père mta3 Princess María Cristina Of Orléans ?"
+ },
+ {
+  "n": 132,
+  "id": "7c1fb98e0bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Maywood, Illinois",
+  "en": "Where was the husband of Monica (Singer) born?",
+  "tn_ar": "وين تولد راجل Monica (Singer)؟",
+  "tunizi": "win touled rajel Monica (Singer) ?",
+  "cs": "win est né le mari mta3 Monica (Singer) ?"
+ },
+ {
+  "n": 133,
+  "id": "1ba2ba8c0bda11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "11 November 1964",
+  "en": "What is the date of death of the composer of film Caminito De Gloria?",
+  "tn_ar": "وقتاش مات الملحن متاع الفيلم Caminito De Gloria؟",
+  "tunizi": "wa9tech met el mola7en mta3 el film Caminito De Gloria ?",
+  "cs": "wa9tech est mort le compositeur mta3 el film Caminito De Gloria ?"
+ },
+ {
+  "n": 134,
+  "id": "6d92780e0bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Boronia",
+  "en": "Where was the place of death of Gilbert Chandler's father?",
+  "tn_ar": "وين مات بو Gilbert Chandler؟",
+  "tunizi": "win met bou Gilbert Chandler ?",
+  "cs": "win est mort le père mta3 Gilbert Chandler ?"
+ },
+ {
+  "n": 135,
+  "id": "7620e1b00bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Ueckermünde",
+  "en": "What is the place of birth of Princess Albertina Frederica Of Baden-Durlach's father?",
+  "tn_ar": "وين تولد بو Princess Albertina Frederica Of Baden-Durlach؟",
+  "tunizi": "win tweled bou Princess Albertina Frederica Of Baden-Durlach ?",
+  "cs": "win est né le père mta3 Princess Albertina Frederica Of Baden-Durlach ?"
+ },
+ {
+  "n": 136,
+  "id": "ee212a820bdc11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Richmond",
+  "en": "What is the place of birth of the director of film The Trail Of The Lonesome Pine (1923 Film)?",
+  "tn_ar": "وين تولد المخرج متاع الفيلم The Trail Of The Lonesome Pine (1923 Film)؟",
+  "tunizi": "win touled el mo5rej mta3 el film The Trail Of The Lonesome Pine (1923 Film) ?",
+  "cs": "win est né le réalisateur mta3 el film The Trail Of The Lonesome Pine (1923 Film) ?"
+ },
+ {
+  "n": 137,
+  "id": "9a37f3b20bda11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Westminster",
+  "en": "Where did Arthur Plantagenet, 1St Viscount Lisle's father die?",
+  "tn_ar": "وين مات بو Arthur Plantagenet, 1St Viscount Lisle؟",
+  "tunizi": "win met bou Arthur Plantagenet, 1St Viscount Lisle ?",
+  "cs": "win est mort le père mta3 Arthur Plantagenet, 1St Viscount Lisle ?"
+ },
+ {
+  "n": 138,
+  "id": "82043b7c0bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Spanish",
+  "en": "Which country Luís Of Portugal, Duke Of Beja's mother is from?",
+  "tn_ar": "أم Luís Of Portugal, Duke Of Beja منين، من أنا بلاد؟",
+  "tunizi": "om Luís Of Portugal, Duke Of Beja mnin, men ena bled ?",
+  "cs": "la mère mta3 Luís Of Portugal, Duke Of Beja men ena pays ?"
+ },
+ {
+  "n": 139,
+  "id": "00223e06084a11ebbd55ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "yes",
+  "en": "Are the directors of both films Adio Kerida and Postcards From London from the same country?",
+  "tn_ar": "المخرجين متاع الفيلمين Adio Kerida و Postcards From London من نفس البلاد؟",
+  "tunizi": "el mo5rjin mta3 el filmin Adio Kerida w Postcards From London men nafs lebled ?",
+  "cs": "les réalisateurs mta3 Adio Kerida w Postcards From London men le même pays ?"
+ },
+ {
+  "n": 140,
+  "id": "2866ecac08ce11ebbd94ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "En Kvinde Er Overflødig",
+  "en": "Which film has the director who was born first, En Kvinde Er Overflødig or Aakrosh (2010 Film)?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد الأول، En Kvinde Er Overflødig ولا Aakrosh (2010 Film)؟",
+  "tunizi": "ema film el mo5rej mte3ou tweled lowel, En Kvinde Er Overflødig wala Aakrosh (2010 Film) ?",
+  "cs": "ema film le réalisateur mte3ou né le premier, En Kvinde Er Overflødig wala Aakrosh (2010 Film) ?"
+ },
+ {
+  "n": 141,
+  "id": "f1145dc6084f11ebbd56ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Monster A Go-Go",
+  "en": "Which film has the director who is older, The Gamecock (Film) or Monster A Go-Go?",
+  "tn_ar": "أما فيلم المخرج متاعو أكبر، The Gamecock (Film) ولا Monster A Go-Go؟",
+  "tunizi": "ema film el mo5rej mte3ou akbar, The Gamecock (Film) wala Monster A Go-Go ?",
+  "cs": "ema film le réalisateur mte3ou plus âgé, The Gamecock (Film) wala Monster A Go-Go ?"
+ },
+ {
+  "n": 142,
+  "id": "58037dd4085811ebbd5aac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Talk Of The Devil",
+  "en": "Which film has the director who was born later, Talk Of The Devil or The Women House Of Brescia?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد بعد، Talk Of The Devil ولا The Women House Of Brescia؟",
+  "tunizi": "ema film el mo5rej mte3ou tweled ba3d, Talk Of The Devil wala The Women House Of Brescia ?",
+  "cs": "ema film le réalisateur mte3ou né après, Talk Of The Devil wala The Women House Of Brescia ?"
+ },
+ {
+  "n": 143,
+  "id": "37379b99085411ebbd59ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "The Heart Of A Man",
+  "en": "Which film has the director born earlier, Questa Volta Parliamo Di Uomini or The Heart Of A Man?",
+  "tn_ar": "أنا فيلم المخرج متاعو تولد قبل، Questa Volta Parliamo Di Uomini ولا The Heart Of A Man؟",
+  "tunizi": "ema film el mo5rej mte3ou tweled 9bal, Questa Volta Parliamo Di Uomini wala The Heart Of A Man ?",
+  "cs": "ema film le réalisateur mte3ou né avant, Questa Volta Parliamo Di Uomini wala The Heart Of A Man ?"
+ },
+ {
+  "n": 144,
+  "id": "52919aa2089911ebbd77ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Akropol",
+  "en": "Which film has the director who is older than the other, Akropol or Lies & Illusions?",
+  "tn_ar": "أما فيلم المخرج متاعو أكبر من الآخر، Akropol ولا Lies & Illusions؟",
+  "tunizi": "ema film el mo5rej mte3ou akbar mel ekher, Akropol wala Lies & Illusions ?",
+  "cs": "ema film le réalisateur mte3ou plus âgé que l'autre, Akropol wala Lies & Illusions ?"
+ },
+ {
+  "n": 145,
+  "id": "5564b4ec08b411ebbd87ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Revenge!",
+  "en": "Which film whose director was born first, Savage Breed or Revenge!?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد الأول، Savage Breed ولا Revenge!؟",
+  "tunizi": "ena film el mo5rej mte3ou tweled lowel, Savage Breed wala Revenge! ?",
+  "cs": "ema film le réalisateur mte3ou né le premier, Savage Breed wala Revenge! ?"
+ },
+ {
+  "n": 146,
+  "id": "befd140a088511ebbd6dac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Ana And The Wolves",
+  "en": "Which film has the director who is older than the other, The Burning Moon or Ana And The Wolves?",
+  "tn_ar": "أما فيلم المخرج متاعو أكبر من الآخر، The Burning Moon ولا Ana And The Wolves؟",
+  "tunizi": "ema film el mo5rej mte3ou akbar mel ekher, The Burning Moon wala Ana And The Wolves ?",
+  "cs": "ema film le réalisateur mte3ou plus âgé que l'autre, The Burning Moon wala Ana And The Wolves ?"
+ },
+ {
+  "n": 147,
+  "id": "f0a0282808ce11ebbd94ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Mandela'S Gun",
+  "en": "Which film has the director who was born first, The Fifth Element or Mandela'S Gun?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد الأول، The Fifth Element ولا Mandela'S Gun؟",
+  "tunizi": "ema film el mo5rej mte3ou tweled lowel, The Fifth Element wala Mandela'S Gun ?",
+  "cs": "ema film le réalisateur mte3ou né le premier, The Fifth Element wala Mandela'S Gun ?"
+ },
+ {
+  "n": 148,
+  "id": "0ad6eeec085811ebbd5aac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "yes",
+  "en": "Are director of film Four Days In November and director of film The Romance Of Tarzan from the same country?",
+  "tn_ar": "المخرج متاع Four Days In November و المخرج متاع The Romance Of Tarzan من نفس البلاد؟",
+  "tunizi": "el mo5rej mta3 Four Days In November w el mo5rej mta3 The Romance Of Tarzan men nafs lebled ?",
+  "cs": "le réalisateur mta3 Four Days In November w le réalisateur mta3 The Romance Of Tarzan men le même pays ?"
+ },
+ {
+  "n": 149,
+  "id": "e0805d20086811ebbd5eac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "A Hill In Korea",
+  "en": "Which film has the director who died later, The Ghost Breakers or A Hill In Korea?",
+  "tn_ar": "أما فيلم المخرج متاعو مات بعد، The Ghost Breakers ولا A Hill In Korea؟",
+  "tunizi": "ema film el mo5rej mte3ou met ba3d, The Ghost Breakers wala A Hill In Korea ?",
+  "cs": "ema film le réalisateur mte3ou mort après, The Ghost Breakers wala A Hill In Korea ?"
+ },
+ {
+  "n": 150,
+  "id": "8905a30c08b311ebbd86ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Trail Of Vengeance",
+  "en": "Which film has the director born first, The Trial Of Joan Of Arc or Trail Of Vengeance?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد الأول، The Trial Of Joan Of Arc ولا Trail Of Vengeance؟",
+  "tunizi": "ema film el mo5rej mte3ou tweled lowel, The Trial Of Joan Of Arc wala Trail Of Vengeance ?",
+  "cs": "ema film le réalisateur mte3ou né le premier, The Trial Of Joan Of Arc wala Trail Of Vengeance ?"
+ },
+ {
+  "n": 151,
+  "id": "32c23401097711ebbdb0ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Pravachakan",
+  "en": "Which film was released earlier, Before I Disappear or Pravachakan?",
+  "tn_ar": "أما فيلم خرج قبل، Before I Disappear ولا Pravachakan؟",
+  "tunizi": "ema film khraj 9bal, Before I Disappear wala Pravachakan ?",
+  "cs": "ema film sorti avant, Before I Disappear wala Pravachakan ?"
+ },
+ {
+  "n": 152,
+  "id": "68a60785087511ebbd67ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Nathaniel Clements, 2Nd Earl Of Leitrim",
+  "en": "Who was born first, Jacques Manset or Nathaniel Clements, 2Nd Earl Of Leitrim?",
+  "tn_ar": "شكون تولد الأول، Jacques Manset ولا Nathaniel Clements, 2Nd Earl Of Leitrim؟",
+  "tunizi": "chkoun touled lowel, Jacques Manset wala Nathaniel Clements, 2Nd Earl Of Leitrim ?",
+  "cs": "chkoun né le premier, Jacques Manset wala Nathaniel Clements, 2Nd Earl Of Leitrim ?"
+ },
+ {
+  "n": 153,
+  "id": "81c2b0fd098611ebbdb0ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Are Blaaksedijk and Swifterbant located in the same country?",
+  "tn_ar": "Blaaksedijk و Swifterbant في نفس البلاد؟",
+  "tunizi": "Blaaksedijk w Swifterbant fi nafs lebled ?",
+  "cs": "Blaaksedijk w Swifterbant fi le même pays ?"
+ },
+ {
+  "n": 154,
+  "id": "f97e734c087011ebbd63ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Do the bands Codeine (Band) and Opafire, originate from the same country?",
+  "tn_ar": "الفرقتين Codeine (Band) و Opafire من نفس البلاد؟",
+  "tunizi": "el firqtin Codeine (Band) w Opafire men nafs lebled ?",
+  "cs": "les groupes Codeine (Band) w Opafire men le même pays ?"
+ },
+ {
+  "n": 155,
+  "id": "f2394fbd084b11ebbd56ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "yes",
+  "en": "Are both Gillam Airport and St. François Xavier Airport located in the same country?",
+  "tn_ar": "المطارين Gillam Airport و St. François Xavier Airport في نفس البلاد؟",
+  "tunizi": "el matarin Gillam Airport w St. François Xavier Airport fi nafs lebled ?",
+  "cs": "les aéroports Gillam Airport w St. François Xavier Airport fi le même pays ?"
+ },
+ {
+  "n": 156,
+  "id": "1ce02038090011ebbdadac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Jawani Phir Nahi Ani",
+  "en": "Which film was released more recently, Beneath The 12-Mile Reef or Jawani Phir Nahi Ani?",
+  "tn_ar": "أما فيلم خرج مؤخر، Beneath The 12-Mile Reef ولا Jawani Phir Nahi Ani؟",
+  "tunizi": "ema film khraj m2a5er, Beneath The 12-Mile Reef wala Jawani Phir Nahi Ani ?",
+  "cs": "ema film sorti le plus récemment, Beneath The 12-Mile Reef wala Jawani Phir Nahi Ani ?"
+ },
+ {
+  "n": 157,
+  "id": "274d151108f311ebbdaaac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Daniel Teklehaimanot",
+  "en": "Who is younger, Andrzej Gajewski or Daniel Teklehaimanot?",
+  "tn_ar": "شكون الأصغر، Andrzej Gajewski ولا Daniel Teklehaimanot؟",
+  "tunizi": "chkoun asghar, Andrzej Gajewski wala Daniel Teklehaimanot ?",
+  "cs": "chkoun le plus jeune, Andrzej Gajewski wala Daniel Teklehaimanot ?"
+ },
+ {
+  "n": 158,
+  "id": "20bbba2e088c11ebbd6fac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Seamus Kotyk",
+  "en": "Who is older, Alex Tyrrell or Seamus Kotyk?",
+  "tn_ar": "شكون الأكبر، Alex Tyrrell ولا Seamus Kotyk؟",
+  "tunizi": "chkoun akbar, Alex Tyrrell wala Seamus Kotyk ?",
+  "cs": "chkoun le plus âgé, Alex Tyrrell wala Seamus Kotyk ?"
+ },
+ {
+  "n": 159,
+  "id": "cc93bb5c090711ebbdadac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Difendo Il Mio Amore",
+  "en": "Which film came out first, Difendo Il Mio Amore or The Bloody Brood?",
+  "tn_ar": "أما فيلم خرج الأول، Difendo Il Mio Amore ولا The Bloody Brood؟",
+  "tunizi": "ema film khraj lowel, Difendo Il Mio Amore wala The Bloody Brood ?",
+  "cs": "ema film sorti en premier, Difendo Il Mio Amore wala The Bloody Brood ?"
+ },
+ {
+  "n": 160,
+  "id": "b4ecd693086911ebbd5eac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Karl Francis",
+  "en": "Who is younger, Louis Abel Beffroy De Reigny or Karl Francis?",
+  "tn_ar": "شكون الأصغر، Louis Abel Beffroy De Reigny ولا Karl Francis؟",
+  "tunizi": "chkoun asghar, Louis Abel Beffroy De Reigny wala Karl Francis ?",
+  "cs": "chkoun le plus jeune, Louis Abel Beffroy De Reigny wala Karl Francis ?"
+ },
+ {
+  "n": 161,
+  "id": "4e1dc515091f11ebbdaeac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Mystère À Shanghai",
+  "en": "Which film came out first, Made Men (Film) or Mystère À Shanghai?",
+  "tn_ar": "أما فيلم خرج الأول، Made Men (Film) ولا Mystère À Shanghai؟",
+  "tunizi": "ema film khraj lowel, Made Men (Film) wala Mystère À Shanghai ?",
+  "cs": "ema film sorti en premier, Made Men (Film) wala Mystère À Shanghai ?"
+ },
+ {
+  "n": 162,
+  "id": "87c708fb087711ebbd67ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "The Pearl Of Death",
+  "en": "Which film was released first, Panneer Pushpangal or The Pearl Of Death?",
+  "tn_ar": "أما فيلم خرج قبل، Panneer Pushpangal ولا The Pearl Of Death؟",
+  "tunizi": "ema film khraj 9bal, Panneer Pushpangal wala The Pearl Of Death ?",
+  "cs": "ema film sorti avant, Panneer Pushpangal wala The Pearl Of Death ?"
+ },
+ {
+  "n": 163,
+  "id": "096205a508f711ebbdaaac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Ashokavanam",
+  "en": "Which film was released more recently, The Master Man or Ashokavanam?",
+  "tn_ar": "أما فيلم خرج مؤخر، The Master Man ولا Ashokavanam؟",
+  "tunizi": "ema film khraj m2a5er, The Master Man wala Ashokavanam ?",
+  "cs": "ema film sorti le plus récemment, The Master Man wala Ashokavanam ?"
+ },
+ {
+  "n": 164,
+  "id": "5b797cbd088911ebbd6eac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Edgar Philip Prindle Wadhams",
+  "en": "Who was born first out of Yannick Buffet and Edgar Philip Prindle Wadhams?",
+  "tn_ar": "شكون تولد الأول، Yannick Buffet ولا Edgar Philip Prindle Wadhams؟",
+  "tunizi": "chkoun touled lowel, Yannick Buffet wala Edgar Philip Prindle Wadhams ?",
+  "cs": "chkoun né le premier, Yannick Buffet wala Edgar Philip Prindle Wadhams ?"
+ },
+ {
+  "n": 165,
+  "id": "5342224c086611ebbd5eac1f6bf848b6",
+  "type": "comparison",
+  "answer": "A Month Of Hungry Ghosts",
+  "en": "Which film was released more recently, A Month Of Hungry Ghosts or London Belongs To Me?",
+  "tn_ar": "أما فيلم خرج مؤخر، A Month Of Hungry Ghosts ولا London Belongs To Me؟",
+  "tunizi": "ema film khraj m2a5er, A Month Of Hungry Ghosts wala London Belongs To Me ?",
+  "cs": "ema film sorti le plus récemment, A Month Of Hungry Ghosts wala London Belongs To Me ?"
+ },
+ {
+  "n": 166,
+  "id": "5029152e085d11ebbd5cac1f6bf848b6",
+  "type": "comparison",
+  "answer": "George Forty",
+  "en": "Who died later, Madan Mohan Mishra or George Forty?",
+  "tn_ar": "شكون مات بعد، Madan Mohan Mishra ولا George Forty؟",
+  "tunizi": "chkoun met ba3d, Madan Mohan Mishra wala George Forty ?",
+  "cs": "chkoun mort après, Madan Mohan Mishra wala George Forty ?"
+ },
+ {
+  "n": 167,
+  "id": "f39d7570089811ebbd77ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Jones Morgan",
+  "en": "Was Jones Morgan or Gerda Sierens born first?",
+  "tn_ar": "شكون تولد الأول، Jones Morgan ولا Gerda Sierens؟",
+  "tunizi": "chkoun touled lowel, Jones Morgan wala Gerda Sierens ?",
+  "cs": "chkoun né le premier, Jones Morgan wala Gerda Sierens ?"
+ },
+ {
+  "n": 168,
+  "id": "e67e273709b011ebbdb0ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Occidentali'S Karma",
+  "en": "Which song came out first, Gang Up or Occidentali'S Karma?",
+  "tn_ar": "أما أغنية خرجت الأول، Gang Up ولا Occidentali'S Karma؟",
+  "tunizi": "ema oghniya khrjet lowel, Gang Up wala Occidentali'S Karma ?",
+  "cs": "ema chanson sortie en premier, Gang Up wala Occidentali'S Karma ?"
+ },
+ {
+  "n": 169,
+  "id": "daf13cb708eb11ebbda7ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Alessandro Rolla",
+  "en": "Who was born first out of Alessandro Rolla and Oskar Joost?",
+  "tn_ar": "شكون تولد الأول، Alessandro Rolla ولا Oskar Joost؟",
+  "tunizi": "chkoun touled lowel, Alessandro Rolla wala Oskar Joost ?",
+  "cs": "chkoun né le premier, Alessandro Rolla wala Oskar Joost ?"
+ },
+ {
+  "n": 170,
+  "id": "f31afa16094511ebbdaeac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Cabin Fever: Patient Zero",
+  "en": "Which film was released more recently, Cabin Fever: Patient Zero or That Awkward Moment?",
+  "tn_ar": "أما فيلم خرج مؤخر، Cabin Fever: Patient Zero ولا That Awkward Moment؟",
+  "tunizi": "ema film khraj m2a5er, Cabin Fever: Patient Zero wala That Awkward Moment ?",
+  "cs": "ema film sorti le plus récemment, Cabin Fever: Patient Zero wala That Awkward Moment ?"
+ },
+ {
+  "n": 171,
+  "id": "b768b18b08fb11ebbdacac1f6bf848b6",
+  "type": "comparison",
+  "answer": "William James Linton",
+  "en": "Who was born first out of Olaf Andreas Gulbransson and William James Linton?",
+  "tn_ar": "شكون تولد الأول، Olaf Andreas Gulbransson ولا William James Linton؟",
+  "tunizi": "chkoun touled lowel, Olaf Andreas Gulbransson wala William James Linton ?",
+  "cs": "chkoun né le premier, Olaf Andreas Gulbransson wala William James Linton ?"
+ },
+ {
+  "n": 172,
+  "id": "b93c6aca099011ebbdb0ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "no",
+  "en": "Are Cheshmeh Shirin, Arsanjan and Kemperi both located in the same country?",
+  "tn_ar": "Cheshmeh Shirin, Arsanjan و Kemperi في نفس البلاد؟",
+  "tunizi": "Cheshmeh Shirin, Arsanjan w Kemperi fi nafs lebled ?",
+  "cs": "Cheshmeh Shirin, Arsanjan w Kemperi fi le même pays ?"
+ },
+ {
+  "n": 173,
+  "id": "47cc27fa08bb11ebbd88ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Art Dorrington",
+  "en": "Who was born first out of Catherine Picard and Art Dorrington?",
+  "tn_ar": "شكون تولد الأول، Catherine Picard ولا Art Dorrington؟",
+  "tunizi": "chkoun touled lowel, Catherine Picard wala Art Dorrington ?",
+  "cs": "chkoun né le premier, Catherine Picard wala Art Dorrington ?"
+ },
+ {
+  "n": 174,
+  "id": "f850838108d611ebbd99ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Stasys Šaparnis",
+  "en": "Who was born first out of Gerda Weissensteiner and Stasys Šaparnis?",
+  "tn_ar": "شكون تولد الأول، Gerda Weissensteiner ولا Stasys Šaparnis؟",
+  "tunizi": "chkoun touled lowel, Gerda Weissensteiner wala Stasys Šaparnis ?",
+  "cs": "chkoun né le premier, Gerda Weissensteiner wala Stasys Šaparnis ?"
+ },
+ {
+  "n": 175,
+  "id": "337c710c08b511ebbd88ac1f6bf848b6",
+  "type": "comparison",
+  "answer": "Thomas Valentine Cooper",
+  "en": "Who died first, Thomas Valentine Cooper or John Ellis Roosevelt?",
+  "tn_ar": "شكون مات الأول، Thomas Valentine Cooper ولا John Ellis Roosevelt؟",
+  "tunizi": "chkoun met lowel, Thomas Valentine Cooper wala John Ellis Roosevelt ?",
+  "cs": "chkoun mort le premier, Thomas Valentine Cooper wala John Ellis Roosevelt ?"
+ },
+ {
+  "n": 176,
+  "id": "f976fbce0bae11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Raoul I of Lusignan",
+  "en": "Who is Marie, Countess Of Eu's paternal grandfather?",
+  "tn_ar": "شكون جد (من جيهة بوها) Marie, Countess Of Eu؟",
+  "tunizi": "chkoun jed (men jihet bouha) Marie, Countess Of Eu ?",
+  "cs": "chkoun le grand-père paternel mta3 Marie, Countess Of Eu ?"
+ },
+ {
+  "n": 177,
+  "id": "5936b2920bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "John of Ibelin, the Old Lord of Beirut",
+  "en": "Who is Balian Of Ibelin (1240–1302)'s paternal grandfather?",
+  "tn_ar": "شكون جد (من جيهة بوه) Balian Of Ibelin (1240–1302)؟",
+  "tunizi": "chkoun jed (men jihet bouh) Balian Of Ibelin (1240–1302) ?",
+  "cs": "chkoun le grand-père paternel mta3 Balian Of Ibelin (1240–1302) ?"
+ },
+ {
+  "n": 178,
+  "id": "3d2336700bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Marie I de Coucy, Countess of Soissons",
+  "en": "Who is the paternal grandmother of Jeanne Of Bar, Countess Of Marle And Soissons?",
+  "tn_ar": "شكون جدة (من جيهة بوها) Jeanne Of Bar, Countess Of Marle And Soissons؟",
+  "tunizi": "chkoun jadda (men jihet bouha) Jeanne Of Bar, Countess Of Marle And Soissons ?",
+  "cs": "chkoun la grand-mère paternelle mta3 Jeanne Of Bar, Countess Of Marle And Soissons ?"
+ },
+ {
+  "n": 179,
+  "id": "1bb1993c0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Abd al-Malik ibn Marwan",
+  "en": "Who is Abd Al-Aziz Ibn Al-Walid's paternal grandfather?",
+  "tn_ar": "شكون جد (من جيهة بوه) Abd Al-Aziz Ibn Al-Walid؟",
+  "tunizi": "chkoun jed (men jihet bouh) Abd Al-Aziz Ibn Al-Walid ?",
+  "cs": "chkoun le grand-père paternel mta3 Abd Al-Aziz Ibn Al-Walid ?"
+ },
+ {
+  "n": 180,
+  "id": "907764820baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Alan fitz Walter",
+  "en": "Who is Alexander Stewart, 4Th High Steward Of Scotland's paternal grandfather?",
+  "tn_ar": "شكون جد (من جيهة بوه) Alexander Stewart, 4Th High Steward Of Scotland؟",
+  "tunizi": "chkoun jed (men jihet bouh) Alexander Stewart, 4Th High Steward Of Scotland ?",
+  "cs": "chkoun le grand-père paternel mta3 Alexander Stewart, 4Th High Steward Of Scotland ?"
+ },
+ {
+  "n": 181,
+  "id": "9231021e0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Margaret Douglas",
+  "en": "Who is Elizabeth Stuart, Countess Of Lennox's mother-in-law?",
+  "tn_ar": "شكون عزوزة (أم راجل) Elizabeth Stuart, Countess Of Lennox؟",
+  "tunizi": "chkoun 3zouza (om rajel) Elizabeth Stuart, Countess Of Lennox ?",
+  "cs": "chkoun la belle-mère mta3 Elizabeth Stuart, Countess Of Lennox ?"
+ },
+ {
+  "n": 182,
+  "id": "61964be60bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Anne Gore",
+  "en": "Who is the paternal grandmother of Arthur Gore, 1St Earl Of Arran?",
+  "tn_ar": "شكون جدة (من جيهة بوه) Arthur Gore, 1St Earl Of Arran؟",
+  "tunizi": "chkoun jadda (men jihet bouh) Arthur Gore, 1St Earl Of Arran ?",
+  "cs": "chkoun la grand-mère paternelle mta3 Arthur Gore, 1St Earl Of Arran ?"
+ },
+ {
+  "n": 183,
+  "id": "27f076aa0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Antiochus",
+  "en": "Who is Phila (Daughter Of Seleucus)'s paternal grandfather?",
+  "tn_ar": "شكون جد (من جيهة بوها) Phila (Daughter Of Seleucus)؟",
+  "tunizi": "chkoun jed (men jihet bouha) Phila (Daughter Of Seleucus) ?",
+  "cs": "chkoun le grand-père paternel mta3 Phila (Daughter Of Seleucus) ?"
+ },
+ {
+  "n": 184,
+  "id": "664960ac0baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Stanley Lane-Poole",
+  "en": "Who is the sibling-in-law of Rachael Poole?",
+  "tn_ar": "شكون نسيب (خو الراجل ولا راجل الأخت) Rachael Poole؟",
+  "tunizi": "chkoun nsib (khou rajel wala rajel okht) Rachael Poole ?",
+  "cs": "chkoun le beau-frère mta3 Rachael Poole ?"
+ },
+ {
+  "n": 185,
+  "id": "7a2249120bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Anton Fredrik Klaveness",
+  "en": "Who is the paternal grandfather of Anton Fredrik Klaveness (1903–1981)?",
+  "tn_ar": "شكون جد (من جيهة بوه) Anton Fredrik Klaveness (1903–1981)؟",
+  "tunizi": "chkoun jed (men jihet bouh) Anton Fredrik Klaveness (1903–1981) ?",
+  "cs": "chkoun le grand-père paternel mta3 Anton Fredrik Klaveness (1903–1981) ?"
+ },
+ {
+  "n": 186,
+  "id": "b23a2b360baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Francis I, Holy Roman Emperor",
+  "en": "Who is Sophie Of France (1786-1787)'s maternal grandfather?",
+  "tn_ar": "شكون جد (من جيهة أمها) Sophie Of France (1786-1787)؟",
+  "tunizi": "chkoun jed (men jihet ommha) Sophie Of France (1786-1787) ?",
+  "cs": "chkoun le grand-père maternel mta3 Sophie Of France (1786-1787) ?"
+ },
+ {
+  "n": 187,
+  "id": "01a204d20bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Walter I, Lord of Avesnes",
+  "en": "Who is the paternal grandfather of James Of Avesnes?",
+  "tn_ar": "شكون جد (من جيهة بوه) James Of Avesnes؟",
+  "tunizi": "chkoun jed (men jihet bouh) James Of Avesnes ?",
+  "cs": "chkoun le grand-père paternel mta3 James Of Avesnes ?"
+ },
+ {
+  "n": 188,
+  "id": "702d1ce40baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Grimoald the Elder",
+  "en": "Who is the father of Vulfetrude?",
+  "tn_ar": "شكون بو Vulfetrude؟",
+  "tunizi": "chkoun bou Vulfetrude ?",
+  "cs": "chkoun le père mta3 Vulfetrude ?"
+ },
+ {
+  "n": 189,
+  "id": "4cc4963c0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Rukn al-Dawla",
+  "en": "Who is the paternal grandfather of Samsam Al-Dawla?",
+  "tn_ar": "شكون جد (من جيهة بوه) Samsam Al-Dawla؟",
+  "tunizi": "chkoun jed (men jihet bouh) Samsam Al-Dawla ?",
+  "cs": "chkoun le grand-père paternel mta3 Samsam Al-Dawla ?"
+ },
+ {
+  "n": 190,
+  "id": "62ab4e000bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Prince Archil of Imereti",
+  "en": "Who is the husband of Princess Elene Of Georgia?",
+  "tn_ar": "شكون راجل Princess Elene Of Georgia؟",
+  "tunizi": "chkoun rajel Princess Elene Of Georgia ?",
+  "cs": "chkoun le mari mta3 Princess Elene Of Georgia ?"
+ },
+ {
+  "n": 191,
+  "id": "623bee3e0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Henry III",
+  "en": "Who is the paternal grandfather of Conrad Ii Of Italy?",
+  "tn_ar": "شكون جد (من جيهة بوه) Conrad Ii Of Italy؟",
+  "tunizi": "chkoun jed (men jihet bouh) Conrad Ii Of Italy ?",
+  "cs": "chkoun le grand-père paternel mta3 Conrad Ii Of Italy ?"
+ },
+ {
+  "n": 192,
+  "id": "6a957b9a0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Archduke Leopold Salvator of Austria",
+  "en": "Who is the father of Archduke Leopold Of Austria, Prince Of Tuscany?",
+  "tn_ar": "شكون بو Archduke Leopold Of Austria, Prince Of Tuscany؟",
+  "tunizi": "chkoun bou Archduke Leopold Of Austria, Prince Of Tuscany ?",
+  "cs": "chkoun le père mta3 Archduke Leopold Of Austria, Prince Of Tuscany ?"
+ },
+ {
+  "n": 193,
+  "id": "d7281cbe0baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Khizr Khoja",
+  "en": "Who is Shir Ali Oglan's paternal grandfather?",
+  "tn_ar": "شكون جد (من جيهة بوه) Shir Ali Oglan؟",
+  "tunizi": "chkoun jed (men jihet bouh) Shir Ali Oglan ?",
+  "cs": "chkoun le grand-père paternel mta3 Shir Ali Oglan ?"
+ },
+ {
+  "n": 194,
+  "id": "58ec780e0baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Béla III of Hungary",
+  "en": "Who is Coloman Of Galicia's paternal grandfather?",
+  "tn_ar": "شكون جد (من جيهة بوه) Coloman Of Galicia؟",
+  "tunizi": "chkoun jed (men jihet bouh) Coloman Of Galicia ?",
+  "cs": "chkoun le grand-père paternel mta3 Coloman Of Galicia ?"
+ },
+ {
+  "n": 195,
+  "id": "f23c75180baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Sancho IV of Castile",
+  "en": "Who is Alfonso De Castilla Y Molina's father?",
+  "tn_ar": "شكون بو Alfonso De Castilla Y Molina؟",
+  "tunizi": "chkoun bou Alfonso De Castilla Y Molina ?",
+  "cs": "chkoun le père mta3 Alfonso De Castilla Y Molina ?"
+ },
+ {
+  "n": 196,
+  "id": "f164bce00baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Frederick VIII of Denmark",
+  "en": "Who is Prince Gorm Of Denmark's paternal grandfather?",
+  "tn_ar": "شكون جد (من جيهة بوه) Prince Gorm Of Denmark؟",
+  "tunizi": "chkoun jed (men jihet bouh) Prince Gorm Of Denmark ?",
+  "cs": "chkoun le grand-père paternel mta3 Prince Gorm Of Denmark ?"
+ },
+ {
+  "n": 197,
+  "id": "6615041e0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Vladimir of Novgorod",
+  "en": "Who is the paternal grandfather of Volodar Of Peremyshl?",
+  "tn_ar": "شكون جد (من جيهة بوه) Volodar Of Peremyshl؟",
+  "tunizi": "chkoun jed (men jihet bouh) Volodar Of Peremyshl ?",
+  "cs": "chkoun le grand-père paternel mta3 Volodar Of Peremyshl ?"
+ },
+ {
+  "n": 198,
+  "id": "0d836ca60baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Peta Nocona",
+  "en": "Who is the sibling-in-law of John Richard Parker?",
+  "tn_ar": "شكون نسيب John Richard Parker؟",
+  "tunizi": "chkoun nsib John Richard Parker ?",
+  "cs": "chkoun le beau-frère mta3 John Richard Parker ?"
+ },
+ {
+  "n": 199,
+  "id": "6b6eb7bc0baf11ebab90acde48001122",
+  "type": "inference",
+  "answer": "Duchess Maria Elisabeth in Bavaria",
+  "en": "Who is Alexandre Berthier, 3Rd Prince Of Wagram's paternal grandmother?",
+  "tn_ar": "شكون جدة (من جيهة بوه) Alexandre Berthier, 3Rd Prince Of Wagram؟",
+  "tunizi": "chkoun jadda (men jihet bouh) Alexandre Berthier, 3Rd Prince Of Wagram ?",
+  "cs": "chkoun la grand-mère paternelle mta3 Alexandre Berthier, 3Rd Prince Of Wagram ?"
+ },
+ {
+  "n": 200,
+  "id": "37a4158e0bb011ebab90acde48001122",
+  "type": "inference",
+  "answer": "Henri de La Trémoille",
+  "en": "Who is the father of Marie Charlotte De La Trémoille?",
+  "tn_ar": "شكون بو Marie Charlotte De La Trémoille؟",
+  "tunizi": "chkoun bou Marie Charlotte De La Trémoille ?",
+  "cs": "chkoun le père mta3 Marie Charlotte De La Trémoille ?"
+ },
+ {
+  "n": 201,
+  "id": "3ae04de80bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "State Correctional Institution – Chester",
+  "en": "Where did the performer of song Levels (Meek Mill Song) go to prison?",
+  "tn_ar": "وين دخل للحبس المغني متاع الأغنية Levels (Meek Mill Song)؟",
+  "tunizi": "win d5al lel 7abs el moghanni mta3 el oghniya Levels (Meek Mill Song) ?",
+  "cs": "win d5al lel prison l'interprète mta3 la chanson Levels (Meek Mill Song) ?"
+ },
+ {
+  "n": 202,
+  "id": "abc451060bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "assassination",
+  "en": "Why did Fahd Hariri's father die?",
+  "tn_ar": "علاش مات بو Fahd Hariri؟",
+  "tunizi": "3lech met bou Fahd Hariri ?",
+  "cs": "3lech est mort le père mta3 Fahd Hariri ?"
+ },
+ {
+  "n": 203,
+  "id": "9dc916080bdc11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Tel Aviv University",
+  "en": "Where did the director of film Blush (2015 Film) study?",
+  "tn_ar": "وين قرا المخرج متاع الفيلم Blush (2015 Film)؟",
+  "tunizi": "win 9ra el mo5rej mta3 el film Blush (2015 Film) ?",
+  "cs": "win a étudié le réalisateur mta3 el film Blush (2015 Film) ?"
+ },
+ {
+  "n": 204,
+  "id": "44e72de60bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Reykjavík",
+  "en": "What is the place of birth of the performer of song Hunter (Björk Song)?",
+  "tn_ar": "وين تولد المغني متاع الأغنية Hunter (Björk Song)؟",
+  "tunizi": "win touled el moghanni mta3 el oghniya Hunter (Björk Song) ?",
+  "cs": "win est né l'interprète mta3 la chanson Hunter (Björk Song) ?"
+ },
+ {
+  "n": 205,
+  "id": "8f5ff8b20bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "5 February 1745",
+  "en": "When did Anna Wilhelmine Of Anhalt-Dessau's mother die?",
+  "tn_ar": "وقتاش ماتت أم Anna Wilhelmine Of Anhalt-Dessau؟",
+  "tunizi": "wa9tech metet om Anna Wilhelmine Of Anhalt-Dessau ?",
+  "cs": "wa9tech est morte la mère mta3 Anna Wilhelmine Of Anhalt-Dessau ?"
+ },
+ {
+  "n": 206,
+  "id": "71d8e20e0bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "London",
+  "en": "What is the place of birth of Clara Novello's father?",
+  "tn_ar": "وين تولد بو Clara Novello؟",
+  "tunizi": "win touled bou Clara Novello ?",
+  "cs": "win est né le père mta3 Clara Novello ?"
+ },
+ {
+  "n": 207,
+  "id": "6deecd7c0bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Texas",
+  "en": "What is the place of birth of the founder of Oak Hill Capital Partners?",
+  "tn_ar": "وين تولد المؤسس متاع Oak Hill Capital Partners؟",
+  "tunizi": "win touled el mo2asses mta3 Oak Hill Capital Partners ?",
+  "cs": "win est né le fondateur mta3 Oak Hill Capital Partners ?"
+ },
+ {
+  "n": 208,
+  "id": "57bf31020bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "La Celle-Saint-Cloud",
+  "en": "Where did Alain Renoir's mother die?",
+  "tn_ar": "وين ماتت أم Alain Renoir؟",
+  "tunizi": "win metet om Alain Renoir ?",
+  "cs": "win est morte la mère mta3 Alain Renoir ?"
+ },
+ {
+  "n": 209,
+  "id": "f06252fc0bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Best Actor",
+  "en": "Which award the performer of song You Changed Me won?",
+  "tn_ar": "أما جائزة ربح المغني متاع الأغنية You Changed Me؟",
+  "tunizi": "ema jé2iza raba7 el moghanni mta3 el oghniya You Changed Me ?",
+  "cs": "ema prix a gagné l'interprète mta3 la chanson You Changed Me ?"
+ },
+ {
+  "n": 210,
+  "id": "6b6fb4400bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Herodium",
+  "en": "Where was the place of burial of Herod Ii's father?",
+  "tn_ar": "وين مدفون بو Herod Ii؟",
+  "tunizi": "win madfoun bou Herod Ii ?",
+  "cs": "win est enterré le père mta3 Herod Ii ?"
+ },
+ {
+  "n": 211,
+  "id": "d70c254e0bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Lancashire",
+  "en": "Where did George Stanley, 9Th Baron Strange's father die?",
+  "tn_ar": "وين مات بو George Stanley, 9Th Baron Strange؟",
+  "tunizi": "win met bou George Stanley, 9Th Baron Strange ?",
+  "cs": "win est mort le père mta3 George Stanley, 9Th Baron Strange ?"
+ },
+ {
+  "n": 212,
+  "id": "7c57df160bd911eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "University of Wisconsin–Milwaukee",
+  "en": "Where did the director of film The Pool (2007 Film) graduate from?",
+  "tn_ar": "منين تخرج المخرج متاع الفيلم The Pool (2007 Film)؟",
+  "tunizi": "mnin t5arrej el mo5rej mta3 el film The Pool (2007 Film) ?",
+  "cs": "mnin a été diplômé le réalisateur mta3 el film The Pool (2007 Film) ?"
+ },
+ {
+  "n": 213,
+  "id": "692515880bdb11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Northern Ireland",
+  "en": "Where was the director of film Inconceivable (2008 Film) born?",
+  "tn_ar": "وين تولد المخرج متاع الفيلم Inconceivable (2008 Film)؟",
+  "tunizi": "win touled el mo5rej mta3 el film Inconceivable (2008 Film) ?",
+  "cs": "win est né le réalisateur mta3 el film Inconceivable (2008 Film) ?"
+ },
+ {
+  "n": 214,
+  "id": "67aaa1940bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "United Kingdom",
+  "en": "What nationality of the company that published Personalized Medicine (Journal)?",
+  "tn_ar": "الشركة اللي نشرت المجلة Personalized Medicine (Journal) منين، من أما بلاد؟",
+  "tunizi": "el chirka elli nachret el majalla Personalized Medicine (Journal) mnin, men ema bled ?",
+  "cs": "la société elli publiat Personalized Medicine (Journal) men ema pays ?"
+ },
+ {
+  "n": 215,
+  "id": "2ecc6bf40bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Baltimore",
+  "en": "Where did the editor of magazine Black Mask (Magazine) die?",
+  "tn_ar": "وين مات رئيس التحرير متاع المجلة Black Mask (Magazine)؟",
+  "tunizi": "win met ra2is et-ta7rir mta3 el majalla Black Mask (Magazine) ?",
+  "cs": "win est mort le rédacteur en chef mta3 le magazine Black Mask (Magazine) ?"
+ },
+ {
+  "n": 216,
+  "id": "7c24f3260bd911eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "American Academy of Dramatic Arts",
+  "en": "Where did the director of film Hero At Large study?",
+  "tn_ar": "وين قرا المخرج متاع الفيلم Hero At Large؟",
+  "tunizi": "win 9ra el mo5rej mta3 el film Hero At Large ?",
+  "cs": "win a étudié le réalisateur mta3 el film Hero At Large ?"
+ },
+ {
+  "n": 217,
+  "id": "955ddc6a0bdc11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Oklahoma City, Oklahoma",
+  "en": "Where was the director of film The Unknown Cavalier born?",
+  "tn_ar": "وين تولد المخرج متاع الفيلم The Unknown Cavalier؟",
+  "tunizi": "win touled el mo5rej mta3 el film The Unknown Cavalier ?",
+  "cs": "win est né le réalisateur mta3 el film The Unknown Cavalier ?"
+ },
+ {
+  "n": 218,
+  "id": "6edf73da0bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "New York",
+  "en": "Where was the director of film The Phantom Foe born?",
+  "tn_ar": "وين تولد المخرج متاع الفيلم The Phantom Foe؟",
+  "tunizi": "win touled el mo5rej mta3 el film The Phantom Foe ?",
+  "cs": "win est né le réalisateur mta3 el film The Phantom Foe ?"
+ },
+ {
+  "n": 219,
+  "id": "d6ef9ae60bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Pirkko Saisio",
+  "en": "Who is the spouse of the director of film Ito: A Diary Of An Urban Priest?",
+  "tn_ar": "شكون مرت (ولا راجل) المخرج متاع الفيلم Ito: A Diary Of An Urban Priest؟",
+  "tunizi": "chkoun mart (wala rajel) el mo5rej mta3 el film Ito: A Diary Of An Urban Priest ?",
+  "cs": "chkoun le conjoint mta3 le réalisateur mta3 el film Ito: A Diary Of An Urban Priest ?"
+ },
+ {
+  "n": 220,
+  "id": "b411910a0bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Bowdoin College",
+  "en": "Where did Henry C. Lord's father graduate from?",
+  "tn_ar": "منين تخرج بو Henry C. Lord؟",
+  "tunizi": "mnin t5arrej bou Henry C. Lord ?",
+  "cs": "mnin a été diplômé le père mta3 Henry C. Lord ?"
+ },
+ {
+  "n": 221,
+  "id": "9feabb260bdc11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Columbia Broadcasting System",
+  "en": "Where does Babe Paley's husband work at?",
+  "tn_ar": "وين يخدم راجل Babe Paley؟",
+  "tunizi": "win ye5dem rajel Babe Paley ?",
+  "cs": "win travaille le mari mta3 Babe Paley ?"
+ },
+ {
+  "n": 222,
+  "id": "096e14a20bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Weston Park",
+  "en": "Where was the place of death of George Thomas Orlando Bridgeman's father?",
+  "tn_ar": "وين مات بو George Thomas Orlando Bridgeman؟",
+  "tunizi": "win met bou George Thomas Orlando Bridgeman ?",
+  "cs": "win est mort le père mta3 George Thomas Orlando Bridgeman ?"
+ },
+ {
+  "n": 223,
+  "id": "16e20a3a0bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "China",
+  "en": "Which country Li Lingrong's husband is from?",
+  "tn_ar": "راجل Li Lingrong منين، من أما بلاد؟",
+  "tunizi": "rajel Li Lingrong mnin, men ema bled ?",
+  "cs": "le mari mta3 Li Lingrong men ema pays ?"
+ },
+ {
+  "n": 224,
+  "id": "207cff740bdd11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Winnipeg, Manitoba",
+  "en": "What is the place of birth of the director of film Level 16?",
+  "tn_ar": "وين تولد المخرج متاع الفيلم Level 16؟",
+  "tunizi": "win touled el mo5rej mta3 el film Level 16 ?",
+  "cs": "win est né le réalisateur mta3 el film Level 16 ?"
+ },
+ {
+  "n": 225,
+  "id": "071266c20bde11eba7f7acde48001122",
+  "type": "compositional",
+  "answer": "Ottoman Empire",
+  "en": "Where was the father of Boghos Nubar born?",
+  "tn_ar": "وين تولد بو Boghos Nubar؟",
+  "tunizi": "win touled bou Boghos Nubar ?",
+  "cs": "win est né le père mta3 Boghos Nubar ?"
+ },
+ {
+  "n": 226,
+  "id": "ec01166e087011ebbd63ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "The Pocket-Knife",
+  "en": "Which film has the director born earlier, Two Balloons or The Pocket-Knife?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد قبل، Two Balloons ولا The Pocket-Knife؟",
+  "tunizi": "ema film el mo5rej mte3ou touled 9bal, Two Balloons wala The Pocket-Knife ?",
+  "cs": "ema film le réalisateur mte3ou né avant, Two Balloons wala The Pocket-Knife ?"
+ },
+ {
+  "n": 227,
+  "id": "23c786fe08d611ebbd98ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "yes",
+  "en": "Are both directors of films La Morte Vivante and Stranger On Horseback from the same country?",
+  "tn_ar": "المخرجين متاع الفيلمين La Morte Vivante و Stranger On Horseback من نفس البلاد؟",
+  "tunizi": "el mo5rjin mta3 el filmin La Morte Vivante w Stranger On Horseback men nafs lebled ?",
+  "cs": "les réalisateurs mta3 La Morte Vivante w Stranger On Horseback men le même pays ?"
+ },
+ {
+  "n": 228,
+  "id": "b088d3ca08e211ebbda4ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Free Guy",
+  "en": "Which film whose director is younger, Forbidden Ground or Free Guy?",
+  "tn_ar": "أما فيلم المخرج متاعو أصغر، Forbidden Ground ولا Free Guy؟",
+  "tunizi": "ema film el mo5rej mte3ou asghar, Forbidden Ground wala Free Guy ?",
+  "cs": "ema film le réalisateur mte3ou plus jeune, Forbidden Ground wala Free Guy ?"
+ },
+ {
+  "n": 229,
+  "id": "2f827d4008c811ebbd91ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Cats & Dogs",
+  "en": "Which film has the director who was born later, Cats & Dogs or Road To Morocco?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد بعد، Cats & Dogs ولا Road To Morocco؟",
+  "tunizi": "ema film el mo5rej mte3ou touled ba3d, Cats & Dogs wala Road To Morocco ?",
+  "cs": "ema film le réalisateur mte3ou né après, Cats & Dogs wala Road To Morocco ?"
+ },
+ {
+  "n": 230,
+  "id": "22d0e6f208b611ebbd88ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Stella Í Orlofi",
+  "en": "Which film has the director who was born first, Stella Í Orlofi or Resurrection (2016 Argentine Film)?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد الأول، Stella Í Orlofi ولا Resurrection (2016 Argentine Film)؟",
+  "tunizi": "ema film el mo5rej mte3ou touled lowel, Stella Í Orlofi wala Resurrection (2016 Argentine Film) ?",
+  "cs": "ema film le réalisateur mte3ou né le premier, Stella Í Orlofi wala Resurrection (2016 Argentine Film) ?"
+ },
+ {
+  "n": 231,
+  "id": "28f8ce4508e511ebbda4ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "no",
+  "en": "Do both films No Highway In The Sky and Funny Face have the directors that share the same nationality?",
+  "tn_ar": "المخرجين متاع الفيلمين No Highway In The Sky و Funny Face عندهم نفس الجنسية؟",
+  "tunizi": "el mo5rjin mta3 el filmin No Highway In The Sky w Funny Face 3andhom nafs el jinsiya ?",
+  "cs": "les réalisateurs mta3 No Highway In The Sky w Funny Face 3andhom la même nationalité ?"
+ },
+ {
+  "n": 232,
+  "id": "890b121c08b111ebbd85ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Kuduz",
+  "en": "Which film has the director born later, Ragazzi Del Juke-Box or Kuduz?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد بعد، Ragazzi Del Juke-Box ولا Kuduz؟",
+  "tunizi": "ema film el mo5rej mte3ou touled ba3d, Ragazzi Del Juke-Box wala Kuduz ?",
+  "cs": "ema film le réalisateur mte3ou né après, Ragazzi Del Juke-Box wala Kuduz ?"
+ },
+ {
+  "n": 233,
+  "id": "ab69635e089811ebbd77ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "yes",
+  "en": "Do director of film Born American and director of film The White Raven (1998 Film) share the same nationality?",
+  "tn_ar": "المخرج متاع الفيلم Born American و المخرج متاع الفيلم The White Raven (1998 Film) عندهم نفس الجنسية؟",
+  "tunizi": "el mo5rej mta3 el film Born American w el mo5rej mta3 el film The White Raven (1998 Film) 3andhom nafs el jinsiya ?",
+  "cs": "le réalisateur mta3 Born American w le réalisateur mta3 The White Raven (1998 Film) 3andhom la même nationalité ?"
+ },
+ {
+  "n": 234,
+  "id": "20063b4a08c311ebbd8dac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "First Case, Second Case",
+  "en": "Which film has the director who died later, The House Behind The Cedars or First Case, Second Case?",
+  "tn_ar": "أما فيلم المخرج متاعو مات بعد، The House Behind The Cedars ولا First Case, Second Case؟",
+  "tunizi": "ema film el mo5rej mte3ou met ba3d, The House Behind The Cedars wala First Case, Second Case ?",
+  "cs": "ema film le réalisateur mte3ou mort après, The House Behind The Cedars wala First Case, Second Case ?"
+ },
+ {
+  "n": 235,
+  "id": "282b45b308c911ebbd92ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Is The Man Who Is Tall Happy?",
+  "en": "Which film whose director is younger, Is The Man Who Is Tall Happy? or Heaven'S Rain?",
+  "tn_ar": "أما فيلم المخرج متاعو أصغر، Is The Man Who Is Tall Happy? ولا Heaven'S Rain؟",
+  "tunizi": "ema film el mo5rej mte3ou asghar, Is The Man Who Is Tall Happy? wala Heaven'S Rain ?",
+  "cs": "ema film le réalisateur mte3ou plus jeune, Is The Man Who Is Tall Happy? wala Heaven'S Rain ?"
+ },
+ {
+  "n": 236,
+  "id": "a5e94ab0086711ebbd5eac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "La Muerte En El Desfiladero",
+  "en": "Which film has the director died later, La Muerte En El Desfiladero or O, Brazen Age?",
+  "tn_ar": "أما فيلم المخرج متاعو مات بعد، La Muerte En El Desfiladero ولا O, Brazen Age؟",
+  "tunizi": "ema film el mo5rej mte3ou met ba3d, La Muerte En El Desfiladero wala O, Brazen Age ?",
+  "cs": "ema film le réalisateur mte3ou mort après, La Muerte En El Desfiladero wala O, Brazen Age ?"
+ },
+ {
+  "n": 237,
+  "id": "5913c73a088311ebbd6dac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Voyage To The End Of The Universe",
+  "en": "Which film has the director who is older, Voyage To The End Of The Universe or Johnny Dangerously?",
+  "tn_ar": "أما فيلم المخرج متاعو أكبر، Voyage To The End Of The Universe ولا Johnny Dangerously؟",
+  "tunizi": "ema film el mo5rej mte3ou akbar, Voyage To The End Of The Universe wala Johnny Dangerously ?",
+  "cs": "ema film le réalisateur mte3ou plus âgé, Voyage To The End Of The Universe wala Johnny Dangerously ?"
+ },
+ {
+  "n": 238,
+  "id": "c933c15308c711ebbd91ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Tonight At Twelve",
+  "en": "Which film has the director who is older than the other, Judy Berlin or Tonight At Twelve?",
+  "tn_ar": "أما فيلم المخرج متاعو أكبر من الآخر، Judy Berlin ولا Tonight At Twelve؟",
+  "tunizi": "ema film el mo5rej mte3ou akbar mel ekher, Judy Berlin wala Tonight At Twelve ?",
+  "cs": "ema film le réalisateur mte3ou plus âgé que l'autre, Judy Berlin wala Tonight At Twelve ?"
+ },
+ {
+  "n": 239,
+  "id": "8e64d2c208b411ebbd88ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Forest Of Love",
+  "en": "Which film has the director who was born later, The Nude Bomb or Forest Of Love?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد بعد، The Nude Bomb ولا Forest Of Love؟",
+  "tunizi": "ema film el mo5rej mte3ou touled ba3d, The Nude Bomb wala Forest Of Love ?",
+  "cs": "ema film le réalisateur mte3ou né après, The Nude Bomb wala Forest Of Love ?"
+ },
+ {
+  "n": 240,
+  "id": "363d81df08d211ebbd95ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Idols Of The Radio",
+  "en": "Which film has the director born earlier, Idols Of The Radio or Solos En La Madrugada?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد قبل، Idols Of The Radio ولا Solos En La Madrugada؟",
+  "tunizi": "ema film el mo5rej mte3ou touled 9bal, Idols Of The Radio wala Solos En La Madrugada ?",
+  "cs": "ema film le réalisateur mte3ou né avant, Idols Of The Radio wala Solos En La Madrugada ?"
+ },
+ {
+  "n": 241,
+  "id": "25d4faf0089d11ebbd78ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "U Nás V Kocourkově",
+  "en": "Which film has the director who died first, U Nás V Kocourkově or Mur Murs?",
+  "tn_ar": "أما فيلم المخرج متاعو مات الأول، U Nás V Kocourkově ولا Mur Murs؟",
+  "tunizi": "ema film el mo5rej mte3ou met lowel, U Nás V Kocourkově wala Mur Murs ?",
+  "cs": "ema film le réalisateur mte3ou mort le premier, U Nás V Kocourkově wala Mur Murs ?"
+ },
+ {
+  "n": 242,
+  "id": "284da54a08a511ebbd7dac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "yes",
+  "en": "Do both directors of films Morals At Midnight and The Death Mask share the same nationality?",
+  "tn_ar": "المخرجين متاع الفيلمين Morals At Midnight و The Death Mask عندهم نفس الجنسية؟",
+  "tunizi": "el mo5rjin mta3 el filmin Morals At Midnight w The Death Mask 3andhom nafs el jinsiya ?",
+  "cs": "les réalisateurs mta3 Morals At Midnight w The Death Mask 3andhom la même nationalité ?"
+ },
+ {
+  "n": 243,
+  "id": "bfb58f38089611ebbd76ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Rough Riders' Round-Up",
+  "en": "Which film has the director died earlier, Rough Riders' Round-Up or Edge Of Fury?",
+  "tn_ar": "أما فيلم المخرج متاعو مات قبل، Rough Riders' Round-Up ولا Edge Of Fury؟",
+  "tunizi": "ema film el mo5rej mte3ou met 9bal, Rough Riders' Round-Up wala Edge Of Fury ?",
+  "cs": "ema film le réalisateur mte3ou mort avant, Rough Riders' Round-Up wala Edge Of Fury ?"
+ },
+ {
+  "n": 244,
+  "id": "ce471ffd086011ebbd5dac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "yes",
+  "en": "Are director of film The Case Is Closed, Forget It and director of film Le Signorine Dello 04 from the same country?",
+  "tn_ar": "المخرج متاع الفيلم The Case Is Closed, Forget It و المخرج متاع الفيلم Le Signorine Dello 04 من نفس البلاد؟",
+  "tunizi": "el mo5rej mta3 el film The Case Is Closed, Forget It w el mo5rej mta3 el film Le Signorine Dello 04 men nafs lebled ?",
+  "cs": "le réalisateur mta3 The Case Is Closed, Forget It w le réalisateur mta3 Le Signorine Dello 04 men le même pays ?"
+ },
+ {
+  "n": 245,
+  "id": "80c2cafa08d911ebbd9cac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "yes",
+  "en": "Do both directors of films The Unfair Sex and When Father Was Away On Business have the same nationality?",
+  "tn_ar": "المخرجين متاع الفيلمين The Unfair Sex و When Father Was Away On Business عندهم نفس الجنسية؟",
+  "tunizi": "el mo5rjin mta3 el filmin The Unfair Sex w When Father Was Away On Business 3andhom nafs el jinsiya ?",
+  "cs": "les réalisateurs mta3 The Unfair Sex w When Father Was Away On Business 3andhom la même nationalité ?"
+ },
+ {
+  "n": 246,
+  "id": "0cde5033087011ebbd62ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Snapshot Of A Crime",
+  "en": "Which film has the director died earlier, Who Hesitates Is Lost or Snapshot Of A Crime?",
+  "tn_ar": "أما فيلم المخرج متاعو مات قبل، Who Hesitates Is Lost ولا Snapshot Of A Crime؟",
+  "tunizi": "ema film el mo5rej mte3ou met 9bal, Who Hesitates Is Lost wala Snapshot Of A Crime ?",
+  "cs": "ema film le réalisateur mte3ou mort avant, Who Hesitates Is Lost wala Snapshot Of A Crime ?"
+ },
+ {
+  "n": 247,
+  "id": "5df2d970087a11ebbd67ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Stop The Wedding",
+  "en": "Which film has the director who was born later, Three Kinds Of Heat or Stop The Wedding?",
+  "tn_ar": "أما فيلم المخرج متاعو تولد بعد، Three Kinds Of Heat ولا Stop The Wedding؟",
+  "tunizi": "ema film el mo5rej mte3ou touled ba3d, Three Kinds Of Heat wala Stop The Wedding ?",
+  "cs": "ema film le réalisateur mte3ou né après, Three Kinds Of Heat wala Stop The Wedding ?"
+ },
+ {
+  "n": 248,
+  "id": "e0ae2d6d08dc11ebbd9dac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Barcelone, Parc Au Crépuscule",
+  "en": "Which film has the director who died earlier, Barcelone, Parc Au Crépuscule or Hammerhead (Film)?",
+  "tn_ar": "أما فيلم المخرج متاعو مات قبل، Barcelone, Parc Au Crépuscule ولا Hammerhead (Film)؟",
+  "tunizi": "ema film el mo5rej mte3ou met 9bal, Barcelone, Parc Au Crépuscule wala Hammerhead (Film) ?",
+  "cs": "ema film le réalisateur mte3ou mort avant, Barcelone, Parc Au Crépuscule wala Hammerhead (Film) ?"
+ },
+ {
+  "n": 249,
+  "id": "af168fc9089711ebbd77ac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Anumodhanam",
+  "en": "Which film has the director who died later, Anumodhanam or House Of Traps?",
+  "tn_ar": "أما فيلم المخرج متاعو مات بعد، Anumodhanam ولا House Of Traps؟",
+  "tunizi": "ema film el mo5rej mte3ou met ba3d, Anumodhanam wala House Of Traps ?",
+  "cs": "ema film le réalisateur mte3ou mort après, Anumodhanam wala House Of Traps ?"
+ },
+ {
+  "n": 250,
+  "id": "94c93dbc085811ebbd5bac1f6bf848b6",
+  "type": "bridge_comparison",
+  "answer": "Borrowed Plumage",
+  "en": "Which film has the director who is older than the other, The Sunset Derby or Borrowed Plumage?",
+  "tn_ar": "أما فيلم المخرج متاعو أكبر من الآخر، The Sunset Derby ولا Borrowed Plumage؟",
+  "tunizi": "ema film el mo5rej mte3ou akbar mel ekher, The Sunset Derby wala Borrowed Plumage ?",
+  "cs": "ema film le réalisateur mte3ou plus âgé que l'autre, The Sunset Derby wala Borrowed Plumage ?"
+ }
+]
