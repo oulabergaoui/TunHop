@@ -4,7 +4,7 @@
 
 ## Data
 
-`data/tunhop_250.json` (and `.csv`) contains 250 questions sampled from the development set of [2WikiMultiHopQA](https://github.com/Alab-NII/2wikimultihop) (Ho et al., 2020), balanced over its four question types. Each question is given in:
+`data/tunhop_250.json` (and `.csv`) contains 250 questions sampled from the development set of [2WikiMultiHopQA](https://github.com/Alab-NII/2wikimultihop) (Ho et al., 2020; official release `data_ids_april7`, downloaded from the link given in that repository), balanced over its four question types. Each question is given in:
 
 | field | version |
 |---|---|
@@ -15,7 +15,7 @@
 
 Other fields: `n` (1–250), `id` (2WikiMultiHopQA id), `type`, `answer` (gold answer). The supporting paragraphs and evidence triples are not copied here: take them from 2WikiMultiHopQA with the `id`.
 
-The Tunisian versions were drafted, revised and validated by two native speakers. Named entities are kept unchanged.
+The Tunisian versions were first drafted automatically, then corrected and cross-validated by two native speakers (see the paper for the procedure and agreement). Named entities are kept unchanged.
 
 `data/glossary_tunisian.csv`: the 37 common Tunisian words (Tunizi and Arabic-script spellings, English gloss) used in the glossary repair.
 
@@ -27,7 +27,11 @@ The Tunisian versions were drafted, revised and validated by two native speakers
 * `notebooks/`: the Google Colab notebooks used for the runs (free T4 GPU; Qwen2.5-7B in 4-bit). They read and write the files in a Google Drive folder; change the folder id and file ids to use them.
 * `analysis/`: scripts that compute every number, table and figure of the paper from the answer files (`make_all.sh`, statistics with paired bootstrap confidence intervals, decomposition-trace analysis, repair tables).
 
-Models: Qwen2.5-1.5B-Instruct, Qwen2.5-3B-Instruct, Phi-3.5-mini-instruct and Qwen2.5-7B-Instruct (4-bit), from Hugging Face, with greedy decoding.
+Models (Hugging Face), with greedy decoding:
+* [Qwen/Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct)
+* [Qwen/Qwen2.5-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct)
+* [microsoft/Phi-3.5-mini-instruct](https://huggingface.co/microsoft/Phi-3.5-mini-instruct)
+* [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) (4-bit)
 
 ## Results
 
