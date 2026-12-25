@@ -1,6 +1,6 @@
 # TunHop
 
-**TunHop** is a small multi-hop question answering benchmark in English and in three written forms of Tunisian Arabic. It accompanies the paper *TunHop: Do Small and Large Language Models Hallucinate More in Tunisian Arabic? A Multi-Hop QA Study* (CHOMPS 2027 workshop, under review).
+**TunHop** is a small multi-hop question answering benchmark in English and in three written forms of Tunisian Arabic. It accompanies the paper *TunHop: Do Small Language Models Hallucinate More in Tunisian Arabic? A Multi-Hop QA Study* (CHOMPS 2027 workshop, under review).
 
 ## Data
 
